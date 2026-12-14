@@ -1,0 +1,17 @@
+{
+ "key": "KPAAB-KAB",
+ "version": 1,
+ "slots": 14553000,
+ "legal": 7308656,
+ "moves": 47010419,
+ "red_to_move": {
+  "win": 7990,
+  "draw": 3541128,
+  "loss": 0
+ },
+ "longest_mate": 21,
+ "seconds": {
+  "moves": 186.2,
+  "solve": 12.8
+ }
+}

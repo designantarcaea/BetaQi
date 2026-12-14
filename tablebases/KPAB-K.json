@@ -1,0 +1,17 @@
+{
+ "key": "KPAB-K",
+ "version": 1,
+ "slots": 207900,
+ "legal": 127632,
+ "moves": 592580,
+ "red_to_move": {
+  "win": 52269,
+  "draw": 9528,
+  "loss": 0
+ },
+ "longest_mate": 22,
+ "seconds": {
+  "moves": 2.2,
+  "solve": 0.1
+ }
+}

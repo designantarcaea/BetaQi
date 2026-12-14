@@ -1,0 +1,17 @@
+{
+ "key": "KNB-KAA",
+ "version": 1,
+ "slots": 680400,
+ "legal": 364730,
+ "moves": 2271201,
+ "red_to_move": {
+  "win": 12323,
+  "draw": 164761,
+  "loss": 0
+ },
+ "longest_mate": 45,
+ "seconds": {
+  "moves": 9.1,
+  "solve": 1.1
+ }
+}

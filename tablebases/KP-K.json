@@ -1,0 +1,17 @@
+{
+ "key": "KP-K",
+ "version": 1,
+ "slots": 5940,
+ "legal": 3906,
+ "moves": 11874,
+ "red_to_move": {
+  "win": 1602,
+  "draw": 288,
+  "loss": 0
+ },
+ "longest_mate": 20,
+ "seconds": {
+  "moves": 0.0,
+  "solve": 0.0
+ }
+}

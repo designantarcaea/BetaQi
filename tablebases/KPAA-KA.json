@@ -1,0 +1,17 @@
+{
+ "key": "KPAA-KA",
+ "version": 1,
+ "slots": 297000,
+ "legal": 154961,
+ "moves": 690616,
+ "red_to_move": {
+  "win": 5275,
+  "draw": 69941,
+  "loss": 0
+ },
+ "longest_mate": 21,
+ "seconds": {
+  "moves": 2.8,
+  "solve": 0.2
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "KN-KAABB",
+ "version": 1,
+ "slots": 2041200,
+ "legal": 1090152,
+ "moves": 7549614,
+ "red_to_move": {
+  "win": 2616,
+  "draw": 528195,
+  "loss": 0
+ },
+ "longest_mate": 1,
+ "seconds": {
+  "moves": 30.2,
+  "solve": 0.5
+ }
+}

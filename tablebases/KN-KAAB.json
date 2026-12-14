@@ -1,0 +1,17 @@
+{
+ "key": "KN-KAAB",
+ "version": 1,
+ "slots": 680400,
+ "legal": 366942,
+ "moves": 2300989,
+ "red_to_move": {
+  "win": 1551,
+  "draw": 176895,
+  "loss": 0
+ },
+ "longest_mate": 43,
+ "seconds": {
+  "moves": 9.1,
+  "solve": 1.2
+ }
+}

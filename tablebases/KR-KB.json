@@ -1,0 +1,17 @@
+{
+ "key": "KR-KB",
+ "version": 1,
+ "slots": 68040,
+ "legal": 40974,
+ "moves": 391487,
+ "red_to_move": {
+  "win": 18087,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 12,
+ "seconds": {
+  "moves": 1.2,
+  "solve": 0.0
+ }
+}

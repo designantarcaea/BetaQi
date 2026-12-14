@@ -1,0 +1,17 @@
+{
+ "key": "KNAA-KA",
+ "version": 1,
+ "slots": 486000,
+ "legal": 246904,
+ "moves": 1416427,
+ "red_to_move": {
+  "win": 119234,
+  "draw": 208,
+  "loss": 13
+ },
+ "longest_mate": 42,
+ "seconds": {
+  "moves": 5.5,
+  "solve": 0.6
+ }
+}

@@ -1,0 +1,8 @@
+﻿code from <project> | AL-1S network <project>\al1s_training_gpu\net_gen_187.npz | tablebases off
+al1s   R+P vs full (车兵仕相全胜士象全)      -> WIN  checkmate after 47 plies (37 s)
+al1s   R+N vs R (车马仕相全胜单车)          -> WIN  stalemate (no legal moves) after 13 plies (6 s)
+al1s   R vs N+2A (车胜马双士)            -> WIN  stalemate (no legal moves) after 17 plies (7 s)
+al1s   R vs N+2B (车胜马双象)            -> WIN  stalemate (no legal moves) after 23 plies (12 s)
+al1s   N+C vs full (马炮仕相全胜士象全)      -> WIN  checkmate after 97 plies (84 s)
+al1s   Black without a Horse (少一马)  -> WIN  checkmate after 59 plies (53 s)
+al1s: 6/6 must-win endgames won

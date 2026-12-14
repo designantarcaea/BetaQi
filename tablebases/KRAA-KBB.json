@@ -1,0 +1,17 @@
+{
+ "key": "KRAA-KBB",
+ "version": 1,
+ "slots": 2041200,
+ "legal": 1067693,
+ "moves": 11088400,
+ "red_to_move": {
+  "win": 481136,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 28,
+ "seconds": {
+  "moves": 41.0,
+  "solve": 2.3
+ }
+}

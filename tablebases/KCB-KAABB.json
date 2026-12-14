@@ -1,0 +1,17 @@
+{
+ "key": "KCB-KAABB",
+ "version": 1,
+ "slots": 14288400,
+ "legal": 7468157,
+ "moves": 88667358,
+ "red_to_move": {
+  "win": 109296,
+  "draw": 3529769,
+  "loss": 0
+ },
+ "longest_mate": 3,
+ "seconds": {
+  "moves": 313.7,
+  "solve": 7.3
+ }
+}

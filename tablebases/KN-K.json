@@ -1,0 +1,17 @@
+{
+ "key": "KN-K",
+ "version": 1,
+ "slots": 9720,
+ "legal": 6336,
+ "moves": 28155,
+ "red_to_move": {
+  "win": 3060,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 14,
+ "seconds": {
+  "moves": 0.1,
+  "solve": 0.0
+ }
+}

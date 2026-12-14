@@ -1,0 +1,17 @@
+{
+ "key": "KRB-KAA",
+ "version": 1,
+ "slots": 680400,
+ "legal": 345977,
+ "moves": 3525641,
+ "red_to_move": {
+  "win": 158331,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 22,
+ "seconds": {
+  "moves": 12.9,
+  "solve": 0.6
+ }
+}

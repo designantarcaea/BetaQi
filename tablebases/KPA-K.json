@@ -1,0 +1,17 @@
+{
+ "key": "KPA-K",
+ "version": 1,
+ "slots": 29700,
+ "legal": 18471,
+ "moves": 66929,
+ "red_to_move": {
+  "win": 7575,
+  "draw": 1368,
+  "loss": 0
+ },
+ "longest_mate": 22,
+ "seconds": {
+  "moves": 0.2,
+  "solve": 0.0
+ }
+}

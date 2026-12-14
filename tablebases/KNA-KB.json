@@ -1,0 +1,17 @@
+{
+ "key": "KNA-KB",
+ "version": 1,
+ "slots": 340200,
+ "legal": 206536,
+ "moves": 1229894,
+ "red_to_move": {
+  "win": 26266,
+  "draw": 73545,
+  "loss": 0
+ },
+ "longest_mate": 31,
+ "seconds": {
+  "moves": 4.3,
+  "solve": 0.5
+ }
+}

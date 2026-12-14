@@ -1,0 +1,17 @@
+{
+ "key": "KPB-KAA",
+ "version": 1,
+ "slots": 415800,
+ "legal": 222853,
+ "moves": 1096515,
+ "red_to_move": {
+  "win": 1104,
+  "draw": 107309,
+  "loss": 0
+ },
+ "longest_mate": 17,
+ "seconds": {
+  "moves": 4.4,
+  "solve": 0.3
+ }
+}

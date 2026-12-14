@@ -1,0 +1,17 @@
+{
+ "key": "KNA-KAAB",
+ "version": 1,
+ "slots": 3402000,
+ "legal": 1680968,
+ "moves": 11359860,
+ "red_to_move": {
+  "win": 6347,
+  "draw": 810699,
+  "loss": 0
+ },
+ "longest_mate": 43,
+ "seconds": {
+  "moves": 45.2,
+  "solve": 6.7
+ }
+}

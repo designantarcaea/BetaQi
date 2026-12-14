@@ -1,0 +1,79 @@
+14:10:28 warm start: A.R.O.N.A. labels positions for 50.0 min with 2 workers
+15:00:29 games played: 882
+15:00:29 114,185 labelled positions in 58 files
+15:00:38 epoch 1: validation policy loss 3.111 (lowest possible 2.178), value loss 0.1159
+15:00:46 epoch 2: validation policy loss 3.094 (lowest possible 2.178), value loss 0.0733
+15:00:54 epoch 3: validation policy loss 3.082 (lowest possible 2.178), value loss 0.0636
+15:01:03 epoch 4: validation policy loss 3.074 (lowest possible 2.178), value loss 0.0550
+15:01:11 epoch 5: validation policy loss 3.067 (lowest possible 2.178), value loss 0.0523
+15:01:19 epoch 6: validation policy loss 3.064 (lowest possible 2.178), value loss 0.0489
+15:01:28 epoch 7: validation policy loss 3.063 (lowest possible 2.178), value loss 0.0480
+15:01:36 epoch 8: validation policy loss 3.064 (lowest possible 2.178), value loss 0.0473
+15:01:44 epoch 9: validation policy loss 3.064 (lowest possible 2.178), value loss 0.0465
+15:01:52 epoch 10: validation policy loss 3.064 (lowest possible 2.178), value loss 0.0450
+15:02:01 epoch 11: validation policy loss 3.060 (lowest possible 2.178), value loss 0.0436
+15:02:09 epoch 12: validation policy loss 3.060 (lowest possible 2.178), value loss 0.0427
+15:02:17 epoch 13: validation policy loss 3.058 (lowest possible 2.178), value loss 0.0437
+15:02:25 epoch 14: validation policy loss 3.059 (lowest possible 2.178), value loss 0.0426
+15:02:34 epoch 15: validation policy loss 3.061 (lowest possible 2.178), value loss 0.0425
+15:02:42 epoch 16: validation policy loss 3.061 (lowest possible 2.178), value loss 0.0429
+15:02:42 warm-start network saved to Z:\Claude-Work\vscode\BetaQi\al1s_weights.npz
+15:12:44 generation 1: 672 games, red 353, black 277, draw 42, resigned 376, average 66 plies
+15:12:58   trained 352 steps on 45,058 self-play positions (45,058 new): policy loss 2.890, value loss 0.1326
+15:23:03 generation 2: 697 games, red 336, black 321, draw 40, resigned 336, average 67 plies
+15:23:18   trained 365 steps on 91,795 self-play positions (46,737 new): policy loss 2.857, value loss 0.1341
+15:33:20 generation 3: 708 games, red 344, black 311, draw 53, resigned 347, average 66 plies
+15:33:35   trained 369 steps on 139,120 self-play positions (47,325 new): policy loss 2.838, value loss 0.1360
+15:43:38 generation 4: 653 games, red 319, black 285, draw 49, resigned 299, average 71 plies
+15:43:54   trained 363 steps on 185,649 self-play positions (46,529 new): policy loss 2.822, value loss 0.1349
+15:53:56 generation 5: 679 games, red 325, black 307, draw 47, resigned 339, average 70 plies
+15:54:12   trained 373 steps on 233,511 self-play positions (47,862 new): policy loss 2.813, value loss 0.1361
+16:04:14 generation 6: 673 games, red 322, black 311, draw 40, resigned 315, average 71 plies
+16:04:29   trained 374 steps on 281,397 self-play positions (47,886 new): policy loss 2.807, value loss 0.1358
+16:14:31 generation 7: 680 games, red 325, black 313, draw 42, resigned 323, average 70 plies
+16:14:47   trained 373 steps on 306,252 self-play positions (47,758 new): policy loss 2.794, value loss 0.1361
+16:24:50 generation 8: 690 games, red 343, black 295, draw 52, resigned 318, average 68 plies
+16:25:05   trained 371 steps on 308,121 self-play positions (47,563 new): policy loss 2.783, value loss 0.1362
+16:35:07 generation 9: 652 games, red 332, black 274, draw 46, resigned 310, average 71 plies
+16:35:22   trained 364 steps on 307,669 self-play positions (46,646 new): policy loss 2.777, value loss 0.1383
+16:41:13 generation 10: 382 games, red 190, black 164, draw 28, resigned 182, average 73 plies
+16:41:23   trained 218 steps on 312,150 self-play positions (27,906 new): policy loss 2.768, value loss 0.1378
+16:42:06 match al1s_weights.npz vs net_warm.npz, 400 simulations: 36 wins, 2 draws, 2 losses -> 92%
+16:42:06 kept the self-play network
+16:52:09 generation 11: 632 games, red 313, black 253, draw 66, resigned 272, average 75 plies
+16:52:25   trained 373 steps on 313,429 self-play positions (47,808 new): policy loss 2.769, value loss 0.1369
+17:03:26 generation 12: 636 games, red 317, black 262, draw 57, resigned 300, average 75 plies
+17:03:42   trained 372 steps on 313,304 self-play positions (47,737 new): policy loss 2.762, value loss 0.1379
+17:13:44 generation 13: 621 games, red 317, black 260, draw 44, resigned 284, average 78 plies
+17:14:00   trained 380 steps on 314,153 self-play positions (48,735 new): policy loss 2.754, value loss 0.1365
+17:24:02 generation 14: 636 games, red 332, black 262, draw 42, resigned 288, average 76 plies
+17:24:18   trained 379 steps on 314,967 self-play positions (48,572 new): policy loss 2.749, value loss 0.1377
+17:34:20 generation 15: 656 games, red 304, black 294, draw 58, resigned 308, average 74 plies
+17:34:36   trained 379 steps on 316,006 self-play positions (48,602 new): policy loss 2.735, value loss 0.1380
+17:44:38 generation 16: 619 games, red 300, black 254, draw 65, resigned 277, average 79 plies
+17:44:54   trained 383 steps on 304,619 self-play positions (49,123 new): policy loss 2.725, value loss 0.1364
+17:54:59 generation 17: 628 games, red 331, black 245, draw 52, resigned 303, average 78 plies
+17:55:15   trained 384 steps on 316,212 self-play positions (49,187 new): policy loss 2.721, value loss 0.1366
+18:05:16 generation 18: 627 games, red 295, black 273, draw 59, resigned 289, average 77 plies
+18:05:32   trained 380 steps on 316,830 self-play positions (48,715 new): policy loss 2.714, value loss 0.1360
+18:15:34 generation 19: 628 games, red 298, black 265, draw 65, resigned 276, average 77 plies
+18:15:49   trained 379 steps on 317,172 self-play positions (48,520 new): policy loss 2.712, value loss 0.1371
+18:25:52 generation 20: 652 games, red 305, black 298, draw 49, resigned 276, average 75 plies
+18:26:08   trained 383 steps on 317,379 self-play positions (49,063 new): policy loss 2.707, value loss 0.1355
+18:36:11 generation 21: 523 games, red 252, black 213, draw 58, resigned 221, average 80 plies
+18:36:26   trained 327 steps on 311,089 self-play positions (41,948 new): policy loss 2.697, value loss 0.1356
+18:46:29 generation 22: 584 games, red 269, black 252, draw 63, resigned 238, average 78 plies
+18:46:44   trained 355 steps on 307,572 self-play positions (45,506 new): policy loss 2.689, value loss 0.1368
+18:56:46 generation 23: 625 games, red 292, black 272, draw 61, resigned 277, average 78 plies
+18:57:03   trained 383 steps on 307,588 self-play positions (49,085 new): policy loss 2.686, value loss 0.1381
+19:07:05 generation 24: 647 games, red 297, black 278, draw 72, resigned 266, average 76 plies
+19:07:21   trained 385 steps on 308,014 self-play positions (49,304 new): policy loss 2.679, value loss 0.1380
+19:17:24 generation 25: 649 games, red 328, black 258, draw 63, resigned 260, average 76 plies
+19:17:40   trained 385 steps on 308,459 self-play positions (49,327 new): policy loss 2.670, value loss 0.1373
+19:27:42 generation 26: 583 games, red 251, black 264, draw 68, resigned 223, average 80 plies
+19:28:01   trained 366 steps on 306,693 self-play positions (46,921 new): policy loss 2.669, value loss 0.1377
+19:29:02 match al1s_weights.npz vs net_warm.npz, 400 simulations: 40 wins, 0 draws, 0 losses -> 100%
+19:30:06 match al1s_weights.npz vs net_gen_010.npz, 400 simulations: 33 wins, 1 draws, 6 losses -> 84%
+19:32:20 AL-1S (0.5 s per move) vs A.R.O.N.A. BASIC: 6 wins, 1 draws, 3 losses -> 65%
+19:37:48 AL-1S (1.5 s per move) vs A.R.O.N.A. ADVANCED: 4 wins, 2 draws, 4 losses -> 50%
+20:09:41 AL-1S (4 s per move) vs A.R.O.N.A. EXPERT: 0 wins, 1 draws, 9 losses -> 5%

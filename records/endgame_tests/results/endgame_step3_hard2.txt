@@ -1,0 +1,15 @@
+﻿code from <project> | AL-1S network al1s_weights.npz
+arona  R+N vs full (车马胜士象全)         -> WIN  checkmate after 9 plies (2 s)
+arona  2R vs full (双车胜士象全)          -> WIN  stalemate (no legal moves) after 25 plies (3 s)
+arona  R+2P vs full (车双兵胜士象全)       -> WIN  checkmate after 17 plies (7 s)
+arona  R+C vs full (车炮胜士象全)         -> WIN  checkmate after 19 plies (10 s)
+arona  Black without a Chariot (少一车) -> WIN  checkmate after 27 plies (14 s)
+al1s   2R vs full (双车胜士象全)          -> WIN  stalemate (no legal moves) after 25 plies (2 s)
+al1s   R+N vs full (车马胜士象全)         -> WIN  checkmate after 9 plies (2 s)
+al1s   R+C vs full (车炮胜士象全)         -> WIN  checkmate after 31 plies (12 s)
+al1s   R+2P vs full (车双兵胜士象全)       -> WIN  checkmate after 19 plies (11 s)
+arona  Black without N+C (少马炮)      -> WIN  checkmate after 65 plies (41 s)
+al1s   Black without a Chariot (少一车) -> WIN  checkmate after 37 plies (33 s)
+al1s   Black without N+C (少马炮)      -> WIN  checkmate after 43 plies (40 s)
+arona: 6/6 must-win endgames won
+al1s: 6/6 must-win endgames won

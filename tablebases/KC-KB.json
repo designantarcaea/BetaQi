@@ -1,0 +1,17 @@
+{
+ "key": "KC-KB",
+ "version": 1,
+ "slots": 68040,
+ "legal": 45618,
+ "moves": 473954,
+ "red_to_move": {
+  "win": 0,
+  "draw": 22731,
+  "loss": 0
+ },
+ "longest_mate": 0,
+ "seconds": {
+  "moves": 1.3,
+  "solve": 0.0
+ }
+}

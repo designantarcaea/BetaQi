@@ -1,0 +1,449 @@
+15:05:14 --- build 324 of 324 tables (7,557 M positions) with 18 processes, memory budget 16.2 GB
+15:05:15 [1/324] KP-K: 3,906 positions; strong side to move: 1,602 win, 288 draw, 0 loss; longest mate 20 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [2/324] KN-K: 6,336 positions; strong side to move: 3,060 win, 0 draw, 0 loss; longest mate 14 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [3/324] KR-K: 5,832 positions; strong side to move: 2,556 win, 0 draw, 0 loss; longest mate 4 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [4/324] KC-K: 6,552 positions; strong side to move: 0 win, 3,276 draw, 0 loss; longest mate 0 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [5/324] KP-KA: 17,847 positions; strong side to move: 732 win, 7,923 draw, 0 loss; longest mate 13 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [6/324] KPA-K: 18,471 positions; strong side to move: 7,575 win, 1,368 draw, 0 loss; longest mate 22 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [7/324] KPB-K: 27,117 positions; strong side to move: 11,106 win, 2,016 draw, 0 loss; longest mate 20 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [8/324] KP-KB: 27,090 positions; strong side to move: 474 win, 12,642 draw, 0 loss; longest mate 13 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [9/324] KNA-K: 29,580 positions; strong side to move: 14,277 win, 0 draw, 0 loss; longest mate 14 plies; 0 s moves (all processes) + 0 s solving
+15:05:15 [10/324] KN-KA: 29,172 positions; strong side to move: 14,094 win, 36 draw, 0 loss; longest mate 38 plies; 0 s moves (all processes) + 0 s solving
+15:05:16 [11/324] KP-KAA: 32,151 positions; strong side to move: 162 win, 15,477 draw, 0 loss; longest mate 13 plies; 0 s moves (all processes) + 0 s solving
+15:05:16 [12/324] KPAA-K: 34,524 positions; strong side to move: 14,157 win, 2,568 draw, 0 loss; longest mate 22 plies; 0 s moves (all processes) + 0 s solving
+15:05:16 [13/324] KRA-K: 27,423 positions; strong side to move: 12,120 win, 0 draw, 0 loss; longest mate 6 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [14/324] KNB-K: 43,740 positions; strong side to move: 21,114 win, 0 draw, 0 loss; longest mate 14 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [15/324] KR-KA: 27,237 positions; strong side to move: 12,195 win, 0 draw, 0 loss; longest mate 10 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [16/324] KN-KB: 44,316 positions; strong side to move: 5,820 win, 15,609 draw, 0 loss; longest mate 31 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [17/324] KCA-K: 30,540 positions; strong side to move: 15,237 win, 0 draw, 0 loss; longest mate 18 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [18/324] KC-KA: 29,757 positions; strong side to move: 0 win, 14,715 draw, 0 loss; longest mate 0 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [19/324] KRB-K: 40,311 positions; strong side to move: 17,685 win, 0 draw, 0 loss; longest mate 6 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [20/324] KR-KB: 40,974 positions; strong side to move: 18,087 win, 0 draw, 0 loss; longest mate 12 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [21/324] KC-KB: 45,618 positions; strong side to move: 0 win, 22,731 draw, 0 loss; longest mate 0 plies; 1 s moves (all processes) + 0 s solving
+15:05:16 [22/324] KCB-K: 45,231 positions; strong side to move: 0 win, 22,605 draw, 0 loss; longest mate 0 plies; 1 s moves (all processes) + 0 s solving
+15:05:17 [23/324] KPA-KA: 83,628 positions; strong side to move: 3,191 win, 37,383 draw, 0 loss; longest mate 23 plies; 1 s moves (all processes) + 0 s solving
+15:05:17 [24/324] KNAA-K: 54,576 positions; strong side to move: 26,322 win, 0 draw, 3 loss; longest mate 16 plies; 1 s moves (all processes) + 0 s solving
+15:05:17 [25/324] KN-KAA: 52,926 positions; strong side to move: 1,785 win, 23,922 draw, 0 loss; longest mate 43 plies; 1 s moves (all processes) + 0 s solving
+15:05:17 [26/324] KPBB-K: 80,676 positions; strong side to move: 32,994 win, 6,048 draw, 0 loss; longest mate 20 plies; 1 s moves (all processes) + 0 s solving
+15:05:17 [27/324] KP-KBB: 80,478 positions; strong side to move: 0 win, 38,988 draw, 0 loss; longest mate 0 plies; 2 s moves (all processes) + 0 s solving
+15:05:17 [28/324] KRAA-K: 50,904 positions; strong side to move: 22,653 win, 0 draw, 0 loss; longest mate 8 plies; 2 s moves (all processes) + 0 s solving
+15:05:18 [29/324] KPAB-K: 127,632 positions; strong side to move: 52,269 win, 9,528 draw, 0 loss; longest mate 22 plies; 2 s moves (all processes) + 0 s solving
+15:05:18 [30/324] KPB-KA: 123,812 positions; strong side to move: 5,016 win, 55,033 draw, 0 loss; longest mate 23 plies; 2 s moves (all processes) + 0 s solving
+15:05:18 [31/324] KP-KAB: 123,240 positions; strong side to move: 174 win, 59,622 draw, 0 loss; longest mate 9 plies; 2 s moves (all processes) + 0 s solving
+15:05:18 [32/324] KR-KAA: 50,157 positions; strong side to move: 22,938 win, 0 draw, 0 loss; longest mate 20 plies; 2 s moves (all processes) + 0 s solving
+15:05:18 [33/324] KPA-KB: 127,901 positions; strong side to move: 2,225 win, 59,736 draw, 0 loss; longest mate 13 plies; 2 s moves (all processes) + 0 s solving
+15:05:19 [34/324] KNBB-K: 129,384 positions; strong side to move: 62,424 win, 0 draw, 0 loss; longest mate 14 plies; 3 s moves (all processes) + 0 s solving
+15:05:19 [35/324] KCAA-K: 56,298 positions; strong side to move: 28,047 win, 0 draw, 0 loss; longest mate 20 plies; 2 s moves (all processes) + 0 s solving
+15:05:19 [36/324] KNA-KA: 134,970 positions; strong side to move: 65,198 win, 140 draw, 0 loss; longest mate 40 plies; 3 s moves (all processes) + 0 s solving
+15:05:19 [37/324] KC-KAA: 53,223 positions; strong side to move: 1,341 win, 24,663 draw, 0 loss; longest mate 1 plies; 2 s moves (all processes) + 0 s solving
+15:05:19 [38/324] KPB-KB: 187,295 positions; strong side to move: 3,186 win, 87,495 draw, 0 loss; longest mate 13 plies; 4 s moves (all processes) + 0 s solving
+15:05:19 [39/324] KN-KBB: 132,810 positions; strong side to move: 375 win, 63,927 draw, 0 loss; longest mate 29 plies; 3 s moves (all processes) + 0 s solving
+15:05:20 [40/324] KNAB-K: 203,208 positions; strong side to move: 98,031 win, 0 draw, 0 loss; longest mate 16 plies; 4 s moves (all processes) + 0 s solving
+15:05:20 [41/324] KRA-KA: 126,712 positions; strong side to move: 57,080 win, 0 draw, 0 loss; longest mate 10 plies; 4 s moves (all processes) + 0 s solving
+15:05:21 [42/324] KNB-KA: 201,226 positions; strong side to move: 97,183 win, 242 draw, 0 loss; longest mate 40 plies; 4 s moves (all processes) + 0 s solving
+15:05:21 [43/324] KNA-KB: 206,536 positions; strong side to move: 26,266 win, 73,545 draw, 0 loss; longest mate 31 plies; 4 s moves (all processes) + 0 s solving
+15:05:22 [44/324] KRBB-K: 119,394 positions; strong side to move: 52,434 win, 0 draw, 0 loss; longest mate 6 plies; 4 s moves (all processes) + 0 s solving
+15:05:22 [45/324] KN-KAB: 203,211 positions; strong side to move: 9,561 win, 88,989 draw, 0 loss; longest mate 43 plies; 5 s moves (all processes) + 1 s solving
+15:05:22 [46/324] KR-KBB: 123,339 positions; strong side to move: 54,831 win, 0 draw, 0 loss; longest mate 24 plies; 4 s moves (all processes) + 0 s solving
+15:05:22 [47/324] KCA-KA: 137,597 positions; strong side to move: 67,965 win, 0 draw, 0 loss; longest mate 28 plies; 4 s moves (all processes) + 0 s solving
+15:05:23 [48/324] KNB-KB: 304,656 positions; strong side to move: 37,727 win, 109,517 draw, 0 loss; longest mate 31 plies; 7 s moves (all processes) + 1 s solving
+15:05:23 [49/324] KC-KBB: 136,077 positions; strong side to move: 0 win, 67,569 draw, 0 loss; longest mate 0 plies; 4 s moves (all processes) + 0 s solving
+15:05:24 [50/324] KRAB-K: 188,556 positions; strong side to move: 83,379 win, 0 draw, 0 loss; longest mate 8 plies; 6 s moves (all processes) + 0 s solving
+15:05:24 [51/324] KPA-KAA: 149,325 positions; strong side to move: 656 win, 72,001 draw, 0 loss; longest mate 17 plies; 3 s moves (all processes) + 0 s solving
+15:05:24 [52/324] KRB-KA: 188,081 positions; strong side to move: 84,280 win, 0 draw, 0 loss; longest mate 10 plies; 6 s moves (all processes) + 0 s solving
+15:05:24 [53/324] KPAA-KA: 154,961 positions; strong side to move: 5,275 win, 69,941 draw, 0 loss; longest mate 21 plies; 3 s moves (all processes) + 0 s solving
+15:05:25 [54/324] KCBB-K: 133,794 positions; strong side to move: 0 win, 66,834 draw, 0 loss; longest mate 0 plies; 4 s moves (all processes) + 0 s solving
+15:05:25 [55/324] KR-KAB: 190,377 positions; strong side to move: 85,716 win, 0 draw, 0 loss; longest mate 16 plies; 6 s moves (all processes) + 0 s solving
+15:05:25 [56/324] KRA-KB: 192,275 positions; strong side to move: 85,550 win, 0 draw, 0 loss; longest mate 12 plies; 6 s moves (all processes) + 0 s solving
+15:05:26 [57/324] KPAAB-K: 237,270 positions; strong side to move: 97,161 win, 17,784 draw, 0 loss; longest mate 24 plies; 4 s moves (all processes) + 0 s solving
+15:05:26 [58/324] KC-KAB: 206,571 positions; strong side to move: 0 win, 101,910 draw, 0 loss; longest mate 0 plies; 7 s moves (all processes) + 0 s solving
+15:05:27 [59/324] KRB-KB: 281,928 positions; strong side to move: 124,516 win, 0 draw, 0 loss; longest mate 12 plies; 9 s moves (all processes) + 0 s solving
+15:05:27 [60/324] KPABB-K: 377,925 positions; strong side to move: 154,551 win, 28,440 draw, 0 loss; longest mate 22 plies; 8 s moves (all processes) + 0 s solving
+15:05:27 [61/324] KCA-KB: 212,289 positions; strong side to move: 105,564 win, 0 draw, 0 loss; longest mate 30 plies; 7 s moves (all processes) + 1 s solving
+15:05:27 [62/324] KPB-KAA: 222,853 positions; strong side to move: 1,104 win, 107,309 draw, 0 loss; longest mate 17 plies; 4 s moves (all processes) + 0 s solving
+15:05:28 [63/324] KCB-KA: 205,261 positions; strong side to move: 64 win, 101,396 draw, 0 loss; longest mate 1 plies; 7 s moves (all processes) + 0 s solving
+15:05:28 [64/324] KCAB-K: 209,841 positions; strong side to move: 104,664 win, 0 draw, 0 loss; longest mate 22 plies; 7 s moves (all processes) + 0 s solving
+15:05:29 [65/324] KPBB-KA: 368,089 positions; strong side to move: 14,724 win, 163,817 draw, 0 loss; longest mate 23 plies; 8 s moves (all processes) + 0 s solving
+15:05:29 [66/324] KP-KAAB: 220,902 positions; strong side to move: 153 win, 107,340 draw, 0 loss; longest mate 13 plies; 5 s moves (all processes) + 0 s solving
+15:05:30 [67/324] KPAB-KA: 577,555 positions; strong side to move: 21,575 win, 258,657 draw, 0 loss; longest mate 23 plies; 12 s moves (all processes) + 1 s solving
+15:05:30 [68/324] KCB-KB: 313,646 positions; strong side to move: 0 win, 156,234 draw, 0 loss; longest mate 0 plies; 11 s moves (all processes) + 0 s solving
+15:05:30 [69/324] KP-KABB: 364,545 positions; strong side to move: 0 win, 176,967 draw, 0 loss; longest mate 0 plies; 8 s moves (all processes) + 0 s solving
+15:05:30 [70/324] KPAA-KB: 238,644 positions; strong side to move: 4,127 win, 111,547 draw, 0 loss; longest mate 13 plies; 5 s moves (all processes) + 0 s solving
+15:05:32 [71/324] KPA-KAB: 576,736 positions; strong side to move: 766 win, 279,186 draw, 0 loss; longest mate 21 plies; 13 s moves (all processes) + 1 s solving
+15:05:32 [72/324] KNA-KAA: 242,740 positions; strong side to move: 7,872 win, 109,969 draw, 0 loss; longest mate 45 plies; 6 s moves (all processes) + 1 s solving
+15:05:32 [73/324] KPA-KBB: 379,371 positions; strong side to move: 0 win, 183,891 draw, 0 loss; longest mate 0 plies; 8 s moves (all processes) + 0 s solving
+15:05:33 [74/324] KNAA-KA: 246,904 positions; strong side to move: 119,234 win, 208 draw, 13 loss; longest mate 42 plies; 6 s moves (all processes) + 1 s solving
+15:05:34 [75/324] KPB-KBB: 554,157 positions; strong side to move: 0 win, 268,446 draw, 0 loss; longest mate 0 plies; 13 s moves (all processes) + 0 s solving
+15:05:35 [76/324] KPBB-KB: 554,912 positions; strong side to move: 9,162 win, 259,504 draw, 0 loss; longest mate 13 plies; 13 s moves (all processes) + 1 s solving
+15:05:36 [77/324] KNAAB-K: 372,834 positions; strong side to move: 179,748 win, 0 draw, 0 loss; longest mate 20 plies; 9 s moves (all processes) + 0 s solving
+15:05:36 [78/324] KPAB-KB: 880,512 positions; strong side to move: 14,905 win, 411,643 draw, 0 loss; longest mate 13 plies; 20 s moves (all processes) + 1 s solving
+15:05:37 [79/324] KPB-KAB: 851,720 positions; strong side to move: 1,110 win, 412,156 draw, 0 loss; longest mate 21 plies; 20 s moves (all processes) + 1 s solving
+15:05:38 [80/324] KNABB-K: 598,140 positions; strong side to move: 288,405 win, 0 draw, 0 loss; longest mate 16 plies; 15 s moves (all processes) + 0 s solving
+15:05:39 [81/324] KRA-KAA: 230,968 positions; strong side to move: 106,069 win, 0 draw, 0 loss; longest mate 22 plies; 8 s moves (all processes) + 0 s solving
+15:05:39 [82/324] KRAA-KA: 232,896 positions; strong side to move: 105,447 win, 0 draw, 0 loss; longest mate 12 plies; 8 s moves (all processes) + 0 s solving
+15:05:40 [83/324] KNB-KAA: 364,730 positions; strong side to move: 12,323 win, 164,761 draw, 0 loss; longest mate 45 plies; 9 s moves (all processes) + 1 s solving
+15:05:41 [84/324] KNAA-KB: 380,356 positions; strong side to move: 46,254 win, 137,428 draw, 18 loss; longest mate 33 plies; 9 s moves (all processes) + 1 s solving
+15:05:43 [85/324] KNBB-KA: 594,756 positions; strong side to move: 287,130 win, 696 draw, 0 loss; longest mate 40 plies; 15 s moves (all processes) + 2 s solving
+15:05:44 [86/324] KNAB-KA: 926,664 positions; strong side to move: 447,457 win, 936 draw, 0 loss; longest mate 42 plies; 24 s moves (all processes) + 3 s solving
+15:05:45 [87/324] KNA-KBB: 617,918 positions; strong side to move: 1,657 win, 297,346 draw, 0 loss; longest mate 29 plies; 16 s moves (all processes) + 2 s solving
+15:05:45 [88/324] KN-KAAB: 366,942 positions; strong side to move: 1,551 win, 176,895 draw, 0 loss; longest mate 43 plies; 9 s moves (all processes) + 1 s solving
+15:05:47 [89/324] KN-KABB: 606,564 positions; strong side to move: 246 win, 294,288 draw, 0 loss; longest mate 35 plies; 16 s moves (all processes) + 2 s solving
+15:05:48 [90/324] KCA-KAA: 244,187 positions; strong side to move: 119,217 win, 71 draw, 0 loss; longest mate 48 plies; 8 s moves (all processes) + 1 s solving
+15:05:49 [91/324] KCAA-KA: 251,676 positions; strong side to move: 124,227 win, 0 draw, 0 loss; longest mate 30 plies; 9 s moves (all processes) + 1 s solving
+15:05:49 [92/324] KNA-KAB: 938,853 positions; strong side to move: 43,855 win, 411,202 draw, 0 loss; longest mate 43 plies; 24 s moves (all processes) + 4 s solving
+15:05:52 [93/324] KNB-KBB: 909,276 positions; strong side to move: 2,383 win, 437,645 draw, 0 loss; longest mate 29 plies; 25 s moves (all processes) + 3 s solving
+15:05:52 [94/324] KNBB-KB: 897,396 positions; strong side to move: 104,366 win, 329,137 draw, 0 loss; longest mate 31 plies; 24 s moves (all processes) + 3 s solving
+15:05:56 [95/324] KNAB-KB: 1,413,536 positions; strong side to move: 169,803 win, 512,967 draw, 0 loss; longest mate 31 plies; 37 s moves (all processes) + 4 s solving
+15:05:56 [96/324] KRAAB-K: 347,946 positions; strong side to move: 154,860 win, 0 draw, 0 loss; longest mate 10 plies; 12 s moves (all processes) + 0 s solving
+15:05:57 [97/324] KRB-KAA: 345,977 positions; strong side to move: 158,331 win, 0 draw, 0 loss; longest mate 22 plies; 13 s moves (all processes) + 1 s solving
+15:05:57 [98/324] KRABB-K: 555,525 positions; strong side to move: 245,790 win, 0 draw, 0 loss; longest mate 8 plies; 19 s moves (all processes) + 0 s solving
+15:05:58 [99/324] KPAA-KAA: 274,341 positions; strong side to move: 966 win, 132,561 draw, 0 loss; longest mate 17 plies; 6 s moves (all processes) + 0 s solving
+15:05:59 [100/324] KRBB-KA: 556,521 positions; strong side to move: 249,591 win, 0 draw, 0 loss; longest mate 10 plies; 20 s moves (all processes) + 1 s solving
+15:06:00 [101/324] KNB-KAB: 1,396,335 positions; strong side to move: 64,353 win, 612,521 draw, 0 loss; longest mate 43 plies; 38 s moves (all processes) + 6 s solving
+15:06:01 [102/324] KRAB-KA: 870,648 positions; strong side to move: 392,377 win, 0 draw, 0 loss; longest mate 12 plies; 32 s moves (all processes) + 1 s solving
+15:06:02 [103/324] KR-KAAB: 348,564 positions; strong side to move: 160,068 win, 0 draw, 0 loss; longest mate 32 plies; 13 s moves (all processes) + 1 s solving
+15:06:02 [104/324] KRAA-KB: 356,149 positions; strong side to move: 159,493 win, 0 draw, 0 loss; longest mate 14 plies; 12 s moves (all processes) + 0 s solving
+15:06:04 [105/324] KR-KABB: 570,180 positions; strong side to move: 258,150 win, 0 draw, 0 loss; longest mate 36 plies; 22 s moves (all processes) + 2 s solving
+15:06:05 [106/324] KRA-KBB: 577,630 positions; strong side to move: 258,715 win, 0 draw, 0 loss; longest mate 26 plies; 21 s moves (all processes) + 1 s solving
+15:06:07 [107/324] KC-KAAB: 368,157 positions; strong side to move: 6,228 win, 173,433 draw, 0 loss; longest mate 1 plies; 14 s moves (all processes) + 0 s solving
+15:06:07 [108/324] KRA-KAB: 884,210 positions; strong side to move: 400,414 win, 0 draw, 0 loss; longest mate 18 plies; 33 s moves (all processes) + 1 s solving
+15:06:09 [109/324] KC-KABB: 614,415 positions; strong side to move: 0 win, 302,385 draw, 0 loss; longest mate 0 plies; 23 s moves (all processes) + 0 s solving
+15:06:11 [110/324] KRB-KBB: 844,882 positions; strong side to move: 375,634 win, 0 draw, 0 loss; longest mate 26 plies; 32 s moves (all processes) + 2 s solving
+15:06:12 [111/324] KRBB-KB: 831,210 positions; strong side to move: 367,317 win, 0 draw, 0 loss; longest mate 14 plies; 30 s moves (all processes) + 1 s solving
+15:06:15 [112/324] KPAABB-K: 698,712 positions; strong side to move: 285,717 win, 52,776 draw, 0 loss; longest mate 24 plies; 15 s moves (all processes) + 1 s solving
+15:06:16   moves 0.8% done, 1,037,515 positions/s, about 2.0 h of moves left; solving: KRAB-KB
+15:06:16 [113/324] KRAB-KB: 1,316,715 positions; strong side to move: 585,949 win, 0 draw, 0 loss; longest mate 14 plies; 49 s moves (all processes) + 2 s solving
+15:06:19 [114/324] KCAA-KB: 390,642 positions; strong side to move: 193,986 win, 0 draw, 0 loss; longest mate 32 plies; 14 s moves (all processes) + 1 s solving
+15:06:19 [115/324] KRB-KAB: 1,309,165 positions; strong side to move: 589,704 win, 0 draw, 0 loss; longest mate 18 plies; 49 s moves (all processes) + 2 s solving
+15:06:22 [116/324] KCB-KAA: 366,781 positions; strong side to move: 9,277 win, 169,858 draw, 0 loss; longest mate 3 plies; 13 s moves (all processes) + 0 s solving
+15:06:23 [117/324] KCA-KBB: 632,241 positions; strong side to move: 21,949 win, 291,377 draw, 0 loss; longest mate 37 plies; 24 s moves (all processes) + 3 s solving
+15:06:24 [118/324] KCAAB-K: 384,726 positions; strong side to move: 191,640 win, 0 draw, 0 loss; longest mate 22 plies; 14 s moves (all processes) + 1 s solving
+15:06:25 [119/324] KCBB-KA: 606,681 positions; strong side to move: 317 win, 299,434 draw, 0 loss; longest mate 1 plies; 22 s moves (all processes) + 0 s solving
+15:06:27 [120/324] KCABB-K: 617,778 positions; strong side to move: 308,043 win, 0 draw, 0 loss; longest mate 22 plies; 22 s moves (all processes) + 1 s solving
+15:06:28 [121/324] KCA-KAB: 953,906 positions; strong side to move: 71,359 win, 398,751 draw, 0 loss; longest mate 43 plies; 36 s moves (all processes) + 6 s solving
+15:06:28 [122/324] KPBB-KAA: 661,963 positions; strong side to move: 3,222 win, 318,845 draw, 0 loss; longest mate 17 plies; 15 s moves (all processes) + 1 s solving
+15:06:30 [123/324] KPAAB-KA: 1,064,577 positions; strong side to move: 35,342 win, 481,408 draw, 0 loss; longest mate 23 plies; 23 s moves (all processes) + 2 s solving
+15:06:31 [124/324] KPAB-KAA: 1,030,587 positions; strong side to move: 4,358 win, 497,137 draw, 0 loss; longest mate 17 plies; 24 s moves (all processes) + 2 s solving
+15:06:32 [125/324] KCAB-KA: 944,835 positions; strong side to move: 466,564 win, 0 draw, 0 loss; longest mate 32 plies; 36 s moves (all processes) + 3 s solving
+15:06:35 [126/324] KPABB-KA: 1,709,266 positions; strong side to move: 62,412 win, 766,988 draw, 0 loss; longest mate 23 plies; 40 s moves (all processes) + 3 s solving
+15:06:38 [127/324] KCB-KBB: 931,858 positions; strong side to move: 0 win, 462,610 draw, 0 loss; longest mate 0 plies; 36 s moves (all processes) + 0 s solving
+15:06:39 [128/324] KCBB-KB: 923,994 positions; strong side to move: 0 win, 460,101 draw, 0 loss; longest mate 0 plies; 35 s moves (all processes) + 0 s solving
+15:06:41 [129/324] KP-KAABB: 650,169 positions; strong side to move: 315 win, 316,188 draw, 0 loss; longest mate 1 plies; 15 s moves (all processes) + 0 s solving
+15:06:44 [130/324] KPA-KAAB: 1,024,920 positions; strong side to move: 625 win, 498,254 draw, 0 loss; longest mate 13 plies; 23 s moves (all processes) + 1 s solving
+15:06:46 [131/324] KCB-KAB: 1,419,569 positions; strong side to move: 384 win, 699,724 draw, 0 loss; longest mate 1 plies; 54 s moves (all processes) + 1 s solving
+15:06:47 [132/324] KPAA-KAB: 1,067,124 positions; strong side to move: 1,284 win, 516,924 draw, 0 loss; longest mate 9 plies; 24 s moves (all processes) + 1 s solving
+15:06:47 [133/324] KPAA-KBB: 706,644 positions; strong side to move: 0 win, 342,711 draw, 0 loss; longest mate 0 plies; 16 s moves (all processes) + 0 s solving
+15:06:48 [134/324] KCAB-KB: 1,453,291 positions; strong side to move: 722,525 win, 0 draw, 0 loss; longest mate 34 plies; 56 s moves (all processes) + 6 s solving
+15:06:49 [135/324] KPA-KABB: 1,703,820 positions; strong side to move: 0 win, 827,454 draw, 0 loss; longest mate 0 plies; 42 s moves (all processes) + 1 s solving
+15:06:49 [136/324] KNAA-KAA: 440,312 positions; strong side to move: 13,587 win, 200,031 draw, 22 loss; longest mate 45 plies; 10 s moves (all processes) + 2 s solving
+15:06:53 [137/324] KPBB-KBB: 1,635,096 positions; strong side to move: 0 win, 792,024 draw, 0 loss; longest mate 0 plies; 43 s moves (all processes) + 0 s solving
+15:06:56 [138/324] KPAAB-KB: 1,634,762 positions; strong side to move: 27,533 win, 764,821 draw, 0 loss; longest mate 13 plies; 39 s moves (all processes) + 2 s solving
+15:06:59 [139/324] KPAB-KBB: 2,602,200 positions; strong side to move: 0 win, 1,261,251 draw, 0 loss; longest mate 0 plies; 66 s moves (all processes) + 1 s solving
+15:07:04 [140/324] KPB-KAAB: 1,525,880 positions; strong side to move: 975 win, 741,572 draw, 0 loss; longest mate 13 plies; 37 s moves (all processes) + 2 s solving
+15:07:06 [141/324] KPABB-KB: 2,597,455 positions; strong side to move: 42,717 win, 1,215,542 draw, 0 loss; longest mate 13 plies; 65 s moves (all processes) + 3 s solving
+15:07:08 [142/324] KPB-KABB: 2,509,920 positions; strong side to move: 0 win, 1,218,393 draw, 0 loss; longest mate 0 plies; 63 s moves (all processes) + 1 s solving
+15:07:15 [143/324] KPBB-KAB: 2,522,444 positions; strong side to move: 3,006 win, 1,220,956 draw, 0 loss; longest mate 21 plies; 64 s moves (all processes) + 5 s solving
+15:07:16   moves 1.8% done, 1,103,717 positions/s, about 1.9 h of moves left; solving: -
+15:07:18 [144/324] KRAA-KAA: 420,438 positions; strong side to move: 193,766 win, 0 draw, 0 loss; longest mate 24 plies; 15 s moves (all processes) + 1 s solving
+15:07:20 [145/324] KNAABB-K: 1,091,196 positions; strong side to move: 525,807 win, 0 draw, 0 loss; longest mate 20 plies; 27 s moves (all processes) + 1 s solving
+15:07:25 [146/324] KNBB-KAA: 1,076,982 positions; strong side to move: 36,447 win, 486,234 draw, 0 loss; longest mate 45 plies; 28 s moves (all processes) + 5 s solving
+15:07:25 [147/324] KPAB-KAB: 3,969,372 positions; strong side to move: 4,836 win, 1,921,940 draw, 0 loss; longest mate 21 plies; 98 s moves (all processes) + 8 s solving
+15:07:30 [148/324] KNAAB-KA: 1,685,966 positions; strong side to move: 813,944 win, 1,380 draw, 0 loss; longest mate 44 plies; 42 s moves (all processes) + 5 s solving
+15:07:32 [149/324] KNAB-KAA: 1,665,324 positions; strong side to move: 54,053 win, 754,069 draw, 0 loss; longest mate 45 plies; 44 s moves (all processes) + 7 s solving
+15:07:36 [150/324] KNAA-KBB: 1,135,868 positions; strong side to move: 2,824 win, 546,442 draw, 45 loss; longest mate 31 plies; 31 s moves (all processes) + 3 s solving
+15:07:36 [151/324] KN-KAABB: 1,090,152 positions; strong side to move: 2,616 win, 528,195 draw, 0 loss; longest mate 1 plies; 30 s moves (all processes) + 0 s solving
+15:07:38 [152/324] KCAA-KAA: 443,186 positions; strong side to move: 216,381 win, 133 draw, 0 loss; longest mate 44 plies; 16 s moves (all processes) + 2 s solving
+15:07:39 [153/324] KNABB-KA: 2,725,986 positions; strong side to move: 1,315,770 win, 2,676 draw, 0 loss; longest mate 42 plies; 74 s moves (all processes) + 9 s solving
+15:07:45 [154/324] KNA-KAAB: 1,680,968 positions; strong side to move: 6,347 win, 810,699 draw, 0 loss; longest mate 43 plies; 45 s moves (all processes) + 7 s solving
+15:07:46 [155/324] KNAA-KAB: 1,714,731 positions; strong side to move: 79,526 win, 751,045 draw, 78 loss; longest mate 45 plies; 47 s moves (all processes) + 7 s solving
+15:07:55 [156/324] KNA-KABB: 2,798,418 positions; strong side to move: 1,066 win, 1,357,052 draw, 0 loss; longest mate 35 plies; 80 s moves (all processes) + 10 s solving
+15:07:57 [157/324] KNBB-KBB: 2,667,222 positions; strong side to move: 6,423 win, 1,283,691 draw, 0 loss; longest mate 29 plies; 78 s moves (all processes) + 9 s solving
+15:08:03 [158/324] KNAAB-KB: 2,589,770 positions; strong side to move: 298,035 win, 952,118 draw, 0 loss; longest mate 33 plies; 70 s moves (all processes) + 8 s solving
+15:08:13 [159/324] KNAB-KBB: 4,213,404 positions; strong side to move: 10,475 win, 2,027,350 draw, 0 loss; longest mate 29 plies; 124 s moves (all processes) + 13 s solving
+15:08:14 [160/324] KRAABB-K: 1,018,980 positions; strong side to move: 453,591 win, 0 draw, 0 loss; longest mate 10 plies; 35 s moves (all processes) + 1 s solving
+15:08:16 [161/324] KRBB-KAA: 1,022,613 positions; strong side to move: 468,312 win, 0 draw, 0 loss; longest mate 22 plies; 38 s moves (all processes) + 2 s solving
+15:08:16   moves 2.7% done, 1,120,972 positions/s, about 1.8 h of moves left; solving: KNABB-KB, KNB-KAAB
+15:08:20 [162/324] KNABB-KB: 4,144,872 positions; strong side to move: 468,190 win, 1,532,855 draw, 0 loss; longest mate 31 plies; 118 s moves (all processes) + 14 s solving
+15:08:26 [163/324] KNB-KAAB: 2,519,844 positions; strong side to move: 10,161 win, 1,214,754 draw, 0 loss; longest mate 43 plies; 71 s moves (all processes) + 10 s solving
+15:08:35 [164/324] KNB-KABB: 4,152,024 positions; strong side to move: 1,476 win, 2,013,777 draw, 0 loss; longest mate 35 plies; 125 s moves (all processes) + 14 s solving
+15:08:44 [165/324] KNBB-KAB: 4,111,071 positions; strong side to move: 185,425 win, 1,806,515 draw, 0 loss; longest mate 43 plies; 121 s moves (all processes) + 18 s solving
+15:08:46 [166/324] KRAAB-KA: 1,591,144 positions; strong side to move: 720,502 win, 0 draw, 0 loss; longest mate 12 plies; 59 s moves (all processes) + 2 s solving
+15:08:50 [167/324] KRAB-KAA: 1,585,702 positions; strong side to move: 728,500 win, 0 draw, 0 loss; longest mate 24 plies; 61 s moves (all processes) + 3 s solving
+15:08:54 [168/324] KRABB-KA: 2,563,308 positions; strong side to move: 1,155,768 win, 0 draw, 0 loss; longest mate 12 plies; 99 s moves (all processes) + 3 s solving
+15:08:59 [169/324] KR-KAABB: 1,038,006 positions; strong side to move: 393,615 win, 85,050 draw, 0 loss; longest mate 64 plies; 42 s moves (all processes) + 5 s solving
+15:09:02 [170/324] KRAA-KBB: 1,067,693 positions; strong side to move: 481,136 win, 0 draw, 0 loss; longest mate 28 plies; 41 s moves (all processes) + 2 s solving
+15:09:06 [171/324] KNAB-KAB: 6,423,349 positions; strong side to move: 294,813 win, 2,817,164 draw, 0 loss; longest mate 43 plies; 186 s moves (all processes) + 28 s solving
+15:09:06 [172/324] KRA-KAAB: 1,602,965 positions; strong side to move: 739,043 win, 0 draw, 0 loss; longest mate 34 plies; 63 s moves (all processes) + 4 s solving
+15:09:08 [173/324] KRAA-KAB: 1,622,252 positions; strong side to move: 738,170 win, 0 draw, 0 loss; longest mate 20 plies; 62 s moves (all processes) + 3 s solving
+15:09:10 [174/324] KC-KAABB: 1,091,181 positions; strong side to move: 15,213 win, 516,627 draw, 0 loss; longest mate 1 plies; 43 s moves (all processes) + 1 s solving
+15:09:15 [175/324] KRA-KABB: 2,643,893 positions; strong side to move: 1,203,593 win, 0 draw, 0 loss; longest mate 40 plies; 108 s moves (all processes) + 7 s solving
+15:09:16   moves 3.5% done, 1,083,904 positions/s, about 1.9 h of moves left; solving: -
+15:09:21 [176/324] KRBB-KBB: 2,479,749 positions; strong side to move: 1,102,641 win, 0 draw, 0 loss; longest mate 28 plies; 98 s moves (all processes) + 5 s solving
+15:09:24 [177/324] KRAAB-KB: 2,425,799 positions; strong side to move: 1,086,182 win, 0 draw, 0 loss; longest mate 16 plies; 92 s moves (all processes) + 3 s solving
+15:09:38 [178/324] KRAB-KBB: 3,939,979 positions; strong side to move: 1,764,400 win, 0 draw, 0 loss; longest mate 28 plies; 156 s moves (all processes) + 8 s solving
+15:09:44 [179/324] KRABB-KB: 3,863,427 positions; strong side to move: 1,719,600 win, 0 draw, 0 loss; longest mate 14 plies; 147 s moves (all processes) + 5 s solving
+15:09:48 [180/324] KRB-KAAB: 2,395,350 positions; strong side to move: 1,100,421 win, 0 draw, 0 loss; longest mate 34 plies; 95 s moves (all processes) + 6 s solving
+15:10:03 [181/324] KRB-KABB: 3,904,898 positions; strong side to move: 1,768,127 win, 0 draw, 0 loss; longest mate 38 plies; 160 s moves (all processes) + 11 s solving
+15:10:07 [182/324] KRBB-KAB: 3,857,565 positions; strong side to move: 1,738,434 win, 0 draw, 0 loss; longest mate 20 plies; 152 s moves (all processes) + 7 s solving
+15:10:16   moves 4.1% done, 1,039,305 positions/s, about 1.9 h of moves left; solving: KRAB-KAB
+15:10:17 [183/324] KCBB-KAA: 1,083,051 positions; strong side to move: 26,868 win, 501,882 draw, 0 loss; longest mate 3 plies; 40 s moves (all processes) + 1 s solving
+15:10:23 [184/324] KCAA-KBB: 1,161,371 positions; strong side to move: 52,410 win, 522,404 draw, 0 loss; longest mate 35 plies; 42 s moves (all processes) + 6 s solving
+15:10:25 [185/324] KCAABB-K: 1,126,386 positions; strong side to move: 560,997 win, 0 draw, 0 loss; longest mate 22 plies; 41 s moves (all processes) + 2 s solving
+15:10:26 [186/324] KRAB-KAB: 6,052,800 positions; strong side to move: 2,741,428 win, 0 draw, 0 loss; longest mate 20 plies; 242 s moves (all processes) + 11 s solving
+15:10:36 [187/324] KCA-KAAB: 1,687,237 positions; strong side to move: 79,400 win, 743,915 draw, 0 loss; longest mate 51 plies; 65 s moves (all processes) + 11 s solving
+15:10:40 [188/324] KCAA-KAB: 1,742,123 positions; strong side to move: 159,271 win, 698,770 draw, 0 loss; longest mate 51 plies; 66 s moves (all processes) + 12 s solving
+15:10:43 [189/324] KPAAB-KAA: 1,883,735 positions; strong side to move: 6,320 win, 910,583 draw, 0 loss; longest mate 17 plies; 44 s moves (all processes) + 3 s solving
+15:10:48 [190/324] KCAAB-KA: 1,719,006 positions; strong side to move: 848,364 win, 0 draw, 0 loss; longest mate 34 plies; 65 s moves (all processes) + 6 s solving
+15:10:50 [191/324] KCA-KABB: 2,833,471 positions; strong side to move: 34,963 win, 1,358,208 draw, 0 loss; longest mate 35 plies; 114 s moves (all processes) + 14 s solving
+15:10:57 [192/324] KCAB-KAA: 1,675,445 positions; strong side to move: 817,740 win, 503 draw, 0 loss; longest mate 50 plies; 64 s moves (all processes) + 9 s solving
+15:11:02 [193/324] KCABB-KA: 2,779,845 positions; strong side to move: 1,372,305 win, 0 draw, 0 loss; longest mate 34 plies; 109 s moves (all processes) + 10 s solving
+15:11:03 [194/324] KPAABB-KA: 3,133,737 positions; strong side to move: 101,043 win, 1,420,149 draw, 0 loss; longest mate 23 plies; 77 s moves (all processes) + 6 s solving
+15:11:06 [195/324] KPABB-KAA: 3,047,953 positions; strong side to move: 12,372 win, 1,470,929 draw, 0 loss; longest mate 17 plies; 77 s moves (all processes) + 5 s solving
+15:11:07 [196/324] KCBB-KBB: 2,734,107 positions; strong side to move: 0 win, 1,356,999 draw, 0 loss; longest mate 0 plies; 112 s moves (all processes) + 1 s solving
+15:11:11 [197/324] KCB-KAAB: 2,528,411 positions; strong side to move: 44,636 win, 1,188,846 draw, 0 loss; longest mate 3 plies; 101 s moves (all processes) + 2 s solving
+15:11:17   moves 4.9% done, 1,021,738 positions/s, about 2.0 h of moves left; solving: -
+15:11:23 [198/324] KCB-KABB: 4,206,553 positions; strong side to move: 960 win, 2,068,822 draw, 0 loss; longest mate 1 plies; 169 s moves (all processes) + 3 s solving
+15:11:30 [199/324] KPAA-KAAB: 1,880,718 positions; strong side to move: 989 win, 914,716 draw, 0 loss; longest mate 13 plies; 44 s moves (all processes) + 2 s solving
+15:11:32 [200/324] KCBB-KAB: 4,179,915 positions; strong side to move: 1,902 win, 2,058,882 draw, 0 loss; longest mate 1 plies; 166 s moves (all processes) + 2 s solving
+15:11:47 [201/324] KCAAB-KB: 2,660,806 positions; strong side to move: 1,321,189 win, 0 draw, 0 loss; longest mate 34 plies; 101 s moves (all processes) + 8 s solving
+15:12:15 [202/324] KCABB-KB: 4,262,589 positions; strong side to move: 2,118,762 win, 0 draw, 0 loss; longest mate 36 plies; 169 s moves (all processes) + 17 s solving
+15:12:16 [203/324] KCAB-KBB: 4,312,464 positions; strong side to move: 145,328 win, 1,991,557 draw, 0 loss; longest mate 47 plies; 172 s moves (all processes) + 28 s solving
+15:12:17   moves 5.7% done, 1,013,062 positions/s, about 2.0 h of moves left; solving: KCAB-KAB, KPA-KAABB
+15:12:18 [204/324] KPA-KAABB: 3,013,503 positions; strong side to move: 1,275 win, 1,466,106 draw, 0 loss; longest mate 1 plies; 78 s moves (all processes) + 1 s solving
+15:12:19 [205/324] KPAA-KABB: 3,148,011 positions; strong side to move: 0 win, 1,529,436 draw, 0 loss; longest mate 0 plies; 80 s moves (all processes) + 1 s solving
+15:12:28 [206/324] KPAAB-KBB: 4,825,062 positions; strong side to move: 0 win, 2,339,859 draw, 0 loss; longest mate 0 plies; 126 s moves (all processes) + 2 s solving
+15:12:40 [207/324] KPAABB-KB: 4,797,944 positions; strong side to move: 78,579 win, 2,246,839 draw, 0 loss; longest mate 13 plies; 122 s moves (all processes) + 7 s solving
+15:12:48 [208/324] KPABB-KBB: 7,647,729 positions; strong side to move: 0 win, 3,706,455 draw, 0 loss; longest mate 0 plies; 211 s moves (all processes) + 3 s solving
+15:12:52 [209/324] KPB-KAABB: 4,475,535 positions; strong side to move: 2,025 win, 2,176,668 draw, 0 loss; longest mate 1 plies; 119 s moves (all processes) + 2 s solving
+15:12:57 [210/324] KCAB-KAB: 6,527,718 positions; strong side to move: 506,759 win, 2,709,587 draw, 0 loss; longest mate 47 plies; 266 s moves (all processes) + 42 s solving
+15:13:01 [211/324] KPBB-KAAB: 4,516,674 positions; strong side to move: 2,637 win, 2,195,460 draw, 0 loss; longest mate 13 plies; 119 s moves (all processes) + 6 s solving
+15:13:10 [212/324] KPBB-KABB: 7,404,975 positions; strong side to move: 0 win, 3,594,501 draw, 0 loss; longest mate 0 plies; 203 s moves (all processes) + 2 s solving
+15:13:17   moves 6.7% done, 1,044,600 positions/s, about 1.9 h of moves left; solving: -
+15:13:32 [213/324] KPAAB-KAB: 7,308,656 positions; strong side to move: 7,990 win, 3,541,128 draw, 0 loss; longest mate 21 plies; 186 s moves (all processes) + 13 s solving
+15:13:39 [214/324] KPAB-KAAB: 7,051,270 positions; strong side to move: 3,959 win, 3,428,354 draw, 0 loss; longest mate 15 plies; 183 s moves (all processes) + 10 s solving
+15:13:51 [215/324] KPAB-KABB: 11,686,449 positions; strong side to move: 0 win, 5,675,220 draw, 0 loss; longest mate 0 plies; 324 s moves (all processes) + 4 s solving
+15:14:17   moves 7.7% done, 1,071,953 positions/s, about 1.8 h of moves left; solving: KPABB-KAB, KNAAB-KAA, KNAABB-KA
+15:14:21 [216/324] KNAAB-KAA: 3,004,842 positions; strong side to move: 92,773 win, 1,364,578 draw, 0 loss; longest mate 45 plies; 79 s moves (all processes) + 12 s solving
+15:14:29 [217/324] KPABB-KAB: 11,706,220 positions; strong side to move: 12,894 win, 5,669,492 draw, 0 loss; longest mate 21 plies; 314 s moves (all processes) + 25 s solving
+15:14:37 [218/324] KNAABB-KA: 4,932,180 positions; strong side to move: 2,380,161 win, 3,912 draw, 0 loss; longest mate 44 plies; 137 s moves (all processes) + 16 s solving
+15:14:49 [219/324] KNAA-KAAB: 3,045,030 positions; strong side to move: 10,153 win, 1,468,994 draw, 132 loss; longest mate 45 plies; 84 s moves (all processes) + 12 s solving
+15:14:51 [220/324] KNABB-KAA: 4,895,172 positions; strong side to move: 158,994 win, 2,215,461 draw, 0 loss; longest mate 45 plies; 140 s moves (all processes) + 21 s solving
+15:14:52 [221/324] KNA-KAABB: 4,988,154 positions; strong side to move: 10,384 win, 2,417,213 draw, 0 loss; longest mate 1 plies; 148 s moves (all processes) + 3 s solving
+15:15:07 [222/324] KNAA-KABB: 5,102,982 positions; strong side to move: 1,804 win, 2,473,196 draw, 195 loss; longest mate 35 plies; 149 s moves (all processes) + 16 s solving
+15:15:17   moves 8.6% done, 1,082,000 positions/s, about 1.8 h of moves left; solving: KNAAB-KBB, KNAABB-KB
+15:15:24 [223/324] KNAAB-KBB: 7,708,530 positions; strong side to move: 17,764 win, 3,708,290 draw, 0 loss; longest mate 31 plies; 231 s moves (all processes) + 24 s solving
+15:15:36 [224/324] KNAABB-KB: 7,553,832 positions; strong side to move: 818,416 win, 2,826,146 draw, 0 loss; longest mate 33 plies; 218 s moves (all processes) + 24 s solving
+15:15:48 [225/324] KNB-KAABB: 7,460,010 positions; strong side to move: 17,079 win, 3,613,839 draw, 0 loss; longest mate 1 plies; 228 s moves (all processes) + 4 s solving
+15:16:10 [226/324] KNABB-KBB: 12,308,106 positions; strong side to move: 28,053 win, 5,921,814 draw, 0 loss; longest mate 29 plies; 384 s moves (all processes) + 38 s solving
+15:16:18   moves 9.5% done, 1,080,224 positions/s, about 1.8 h of moves left; solving: KNBB-KAAB
+15:16:29 [227/324] KNBB-KAAB: 7,414,290 positions; strong side to move: 28,395 win, 3,574,233 draw, 0 loss; longest mate 43 plies; 223 s moves (all processes) + 32 s solving
+15:16:35 [228/324] KRAAB-KAA: 2,870,670 positions; strong side to move: 1,323,179 win, 0 draw, 0 loss; longest mate 26 plies; 110 s moves (all processes) + 6 s solving
+15:16:42 [229/324] KRAABB-KA: 4,657,416 positions; strong side to move: 2,109,309 win, 0 draw, 0 loss; longest mate 14 plies; 180 s moves (all processes) + 6 s solving
+15:16:55 [230/324] KRABB-KAA: 4,664,652 positions; strong side to move: 2,143,935 win, 0 draw, 0 loss; longest mate 24 plies; 186 s moves (all processes) + 10 s solving
+15:17:01 [231/324] KNBB-KABB: 12,177,000 positions; strong side to move: 3,690 win, 5,903,964 draw, 0 loss; longest mate 35 plies; 386 s moves (all processes) + 44 s solving
+15:17:18   moves 10.4% done, 1,087,651 positions/s, about 1.7 h of moves left; solving: KNAAB-KAB
+15:17:56 [232/324] KNAAB-KAB: 11,672,375 positions; strong side to move: 533,590 win, 5,118,188 draw, 0 loss; longest mate 47 plies; 348 s moves (all processes) + 54 s solving
+15:18:12 [233/324] KNAB-KAAB: 11,495,246 positions; strong side to move: 41,481 win, 5,543,558 draw, 0 loss; longest mate 43 plies; 343 s moves (all processes) + 51 s solving
+15:18:19   moves 11.3% done, 1,087,657 positions/s, about 1.7 h of moves left; solving: KNAB-KABB
+15:19:08 [234/324] KNAB-KABB: 19,079,490 positions; strong side to move: 6,396 win, 9,249,117 draw, 0 loss; longest mate 35 plies; 611 s moves (all processes) + 72 s solving
+15:19:17 [235/324] KRAA-KAAB: 2,913,543 positions; strong side to move: 1,347,792 win, 0 draw, 0 loss; longest mate 38 plies; 114 s moves (all processes) + 9 s solving
+15:19:19   moves 12.0% done, 1,076,420 positions/s, about 1.7 h of moves left; solving: KNABB-KAB, KRA-KAABB, KRAA-KABB, KRAAB-KBB
+15:19:43 [236/324] KRA-KAABB: 4,767,207 positions; strong side to move: 1,782,413 win, 424,237 draw, 0 loss; longest mate 69 plies; 200 s moves (all processes) + 26 s solving
+15:19:55 [237/324] KNABB-KAB: 18,828,513 positions; strong side to move: 848,315 win, 8,269,516 draw, 0 loss; longest mate 43 plies; 590 s moves (all processes) + 86 s solving
+15:19:58 [238/324] KRAA-KABB: 4,842,089 positions; strong side to move: 2,214,302 win, 0 draw, 0 loss; longest mate 42 plies; 197 s moves (all processes) + 15 s solving
+15:20:08 [239/324] KRAABB-KB: 7,078,353 positions; strong side to move: 3,169,083 win, 0 draw, 0 loss; longest mate 16 plies; 278 s moves (all processes) + 10 s solving
+15:20:12 [240/324] KRAAB-KBB: 7,246,945 positions; strong side to move: 3,264,469 win, 0 draw, 0 loss; longest mate 30 plies; 296 s moves (all processes) + 17 s solving
+15:20:20   moves 12.7% done, 1,059,096 positions/s, about 1.7 h of moves left; solving: KRABB-KBB, KRB-KAABB
+15:20:35 [241/324] KRABB-KBB: 11,513,604 positions; strong side to move: 5,155,365 win, 0 draw, 0 loss; longest mate 30 plies; 483 s moves (all processes) + 27 s solving
+15:20:55 [242/324] KRB-KAABB: 7,106,616 positions; strong side to move: 2,667,546 win, 609,978 draw, 0 loss; longest mate 69 plies; 305 s moves (all processes) + 39 s solving
+15:20:56 [243/324] KRBB-KAAB: 7,053,264 positions; strong side to move: 3,241,602 win, 0 draw, 0 loss; longest mate 34 plies; 296 s moves (all processes) + 21 s solving
+15:21:20   moves 13.4% done, 1,046,756 positions/s, about 1.7 h of moves left; solving: KRBB-KABB
+15:21:33 [244/324] KRBB-KABB: 11,458,308 positions; strong side to move: 5,188,962 win, 0 draw, 0 loss; longest mate 40 plies; 492 s moves (all processes) + 34 s solving
+15:21:43 [245/324] KRAAB-KAB: 11,046,616 positions; strong side to move: 5,026,019 win, 0 draw, 0 loss; longest mate 20 plies; 446 s moves (all processes) + 20 s solving
+15:22:16 [246/324] KRAB-KAAB: 10,967,609 positions; strong side to move: 5,057,402 win, 0 draw, 0 loss; longest mate 36 plies; 457 s moves (all processes) + 28 s solving
+15:22:21   moves 14.1% done, 1,037,851 positions/s, about 1.7 h of moves left; solving: -
+15:23:21   moves 14.8% done, 1,029,678 positions/s, about 1.7 h of moves left; solving: KRAB-KABB, KRABB-KAB, KCAA-KAAB
+15:23:23 [247/324] KRAB-KABB: 18,031,747 positions; strong side to move: 8,207,770 win, 0 draw, 0 loss; longest mate 40 plies; 761 s moves (all processes) + 52 s solving
+15:23:42 [248/324] KCAA-KAAB: 3,058,302 positions; strong side to move: 152,902 win, 1,339,649 draw, 0 loss; longest mate 47 plies; 118 s moves (all processes) + 19 s solving
+15:23:47 [249/324] KRABB-KAB: 17,752,722 positions; strong side to move: 8,042,040 win, 0 draw, 0 loss; longest mate 22 plies; 734 s moves (all processes) + 36 s solving
+15:24:16 [250/324] KCA-KAABB: 4,995,269 positions; strong side to move: 103,518 win, 2,331,194 draw, 0 loss; longest mate 51 plies; 204 s moves (all processes) + 35 s solving
+15:24:20 [251/324] KCAA-KABB: 5,166,968 positions; strong side to move: 93,251 win, 2,445,930 draw, 0 loss; longest mate 45 plies; 210 s moves (all processes) + 33 s solving
+15:24:24   moves 15.6% done, 1,027,374 positions/s, about 1.7 h of moves left; solving: KCAAB-KAA, KCAABB-KA, KCABB-KAA, KPAABB-KAA
+15:24:31 [252/324] KCAAB-KAA: 3,025,076 positions; strong side to move: 1,476,650 win, 935 draw, 0 loss; longest mate 46 plies; 118 s moves (all processes) + 14 s solving
+15:24:38 [253/324] KCAABB-KA: 5,030,208 positions; strong side to move: 2,482,101 win, 0 draw, 0 loss; longest mate 34 plies; 200 s moves (all processes) + 18 s solving
+15:24:47 [254/324] KPAABB-KAA: 5,542,113 positions; strong side to move: 17,634 win, 2,680,149 draw, 0 loss; longest mate 17 plies; 144 s moves (all processes) + 9 s solving
+15:24:54 [255/324] KCB-KAABB: 7,468,157 positions; strong side to move: 109,296 win, 3,529,769 draw, 0 loss; longest mate 3 plies; 314 s moves (all processes) + 7 s solving
+15:24:58 [256/324] KCABB-KAA: 4,925,511 positions; strong side to move: 2,403,267 win, 1,527 draw, 0 loss; longest mate 50 plies; 198 s moves (all processes) + 27 s solving
+15:25:01 [257/324] KCBB-KAAB: 7,440,177 positions; strong side to move: 132,527 win, 3,495,988 draw, 0 loss; longest mate 3 plies; 310 s moves (all processes) + 7 s solving
+15:25:27   moves 16.3% done, 1,014,554 positions/s, about 1.7 h of moves left; solving: KCBB-KABB
+15:25:30 [258/324] KCBB-KABB: 12,339,303 positions; strong side to move: 4,755 win, 6,065,202 draw, 0 loss; longest mate 1 plies; 519 s moves (all processes) + 8 s solving
+15:26:09 [259/324] KCAABB-KB: 7,764,042 positions; strong side to move: 3,854,772 win, 0 draw, 0 loss; longest mate 36 plies; 308 s moves (all processes) + 27 s solving
+15:26:27   moves 17.0% done, 1,008,113 positions/s, about 1.7 h of moves left; solving: KCAAB-KBB
+15:26:47 [260/324] KCAAB-KBB: 7,884,769 positions; strong side to move: 336,793 win, 3,565,500 draw, 0 loss; longest mate 45 plies; 316 s moves (all processes) + 47 s solving
+15:26:49 [261/324] KPAA-KAABB: 5,523,099 positions; strong side to move: 1,995 win, 2,688,144 draw, 0 loss; longest mate 1 plies; 143 s moves (all processes) + 2 s solving
+15:27:00 [262/324] KPAABB-KBB: 14,114,208 positions; strong side to move: 0 win, 6,843,903 draw, 0 loss; longest mate 0 plies; 403 s moves (all processes) + 5 s solving
+15:27:27   moves 17.8% done, 1,007,635 positions/s, about 1.7 h of moves left; solving: KCABB-KBB, KCAAB-KAB
+15:28:16 [263/324] KCABB-KBB: 12,601,683 positions; strong side to move: 414,798 win, 5,828,646 draw, 0 loss; longest mate 61 plies; 533 s moves (all processes) + 109 s solving
+15:28:28   moves 18.4% done, 998,774 positions/s, about 1.7 h of moves left; solving: KCAAB-KAB, KCAB-KAAB
+15:28:56 [264/324] KCAAB-KAB: 11,862,433 positions; strong side to move: 1,035,558 win, 4,806,278 draw, 0 loss; longest mate 57 plies; 487 s moves (all processes) + 94 s solving
+15:29:29   moves 19.1% done, 992,740 positions/s, about 1.7 h of moves left; solving: KCAB-KAAB, KCAB-KABB, KCABB-KAB
+15:29:45 [265/324] KCAB-KAAB: 11,540,051 positions; strong side to move: 549,382 win, 5,080,462 draw, 0 loss; longest mate 55 plies; 482 s moves (all processes) + 89 s solving
+15:30:29   moves 20.2% done, 1,007,088 positions/s, about 1.7 h of moves left; solving: KCAB-KABB, KCABB-KAB, KPBB-KAABB, KPAAB-KAAB
+15:31:12 [266/324] KCAB-KABB: 19,323,547 positions; strong side to move: 203,018 win, 9,296,552 draw, 0 loss; longest mate 45 plies; 838 s moves (all processes) + 136 s solving
+15:31:19 [267/324] KPBB-KAABB: 13,201,341 positions; strong side to move: 5,535 win, 6,420,900 draw, 0 loss; longest mate 1 plies; 387 s moves (all processes) + 7 s solving
+15:31:29   moves 21.2% done, 1,017,243 positions/s, about 1.6 h of moves left; solving: KCABB-KAB, KPAAB-KAAB, KPAAB-KABB, KPAB-KAABB
+15:31:39 [268/324] KPAAB-KAAB: 12,877,106 positions; strong side to move: 6,219 win, 6,263,606 draw, 0 loss; longest mate 15 plies; 355 s moves (all processes) + 20 s solving
+15:31:47 [269/324] KPAAB-KABB: 21,494,787 positions; strong side to move: 0 win, 10,442,442 draw, 0 loss; longest mate 0 plies; 623 s moves (all processes) + 8 s solving
+15:31:58 [270/324] KPAB-KAABB: 20,666,781 positions; strong side to move: 8,145 win, 10,055,082 draw, 0 loss; longest mate 1 plies; 605 s moves (all processes) + 10 s solving
+15:32:03 [271/324] KCABB-KAB: 19,138,614 positions; strong side to move: 1,427,718 win, 8,000,214 draw, 0 loss; longest mate 47 plies; 825 s moves (all processes) + 138 s solving
+15:32:29   moves 22.2% done, 1,027,654 positions/s, about 1.6 h of moves left; solving: KPAABB-KAB, KPABB-KAAB
+15:32:42 [272/324] KPAABB-KAB: 21,446,468 positions; strong side to move: 21,000 win, 10,393,408 draw, 0 loss; longest mate 21 plies; 617 s moves (all processes) + 45 s solving
+15:32:50 [273/324] KPABB-KAAB: 20,787,036 positions; strong side to move: 10,629 win, 10,108,158 draw, 0 loss; longest mate 15 plies; 602 s moves (all processes) + 32 s solving
+15:33:28 [274/324] KPABB-KABB: 34,344,534 positions; strong side to move: 0 win, 16,677,816 draw, 0 loss; longest mate 0 plies; 1032 s moves (all processes) + 12 s solving
+15:33:30   moves 23.2% done, 1,033,813 positions/s, about 1.6 h of moves left; solving: KNAABB-KAA
+15:33:49 [275/324] KNAA-KAABB: 9,023,712 positions; strong side to move: 15,852 win, 4,373,160 draw, 330 loss; longest mate 1 plies; 266 s moves (all processes) + 5 s solving
+15:34:01 [276/324] KNAABB-KAA: 8,785,092 positions; strong side to move: 271,305 win, 3,987,657 draw, 0 loss; longest mate 45 plies; 250 s moves (all processes) + 32 s solving
+15:34:30   moves 24.1% done, 1,037,192 positions/s, about 1.5 h of moves left; solving: KNAABB-KBB
+15:35:01 [277/324] KRAABB-KAA: 8,397,414 positions; strong side to move: 3,871,284 win, 0 draw, 0 loss; longest mate 26 plies; 328 s moves (all processes) + 18 s solving
+15:35:31   moves 25.0% done, 1,041,225 positions/s, about 1.5 h of moves left; solving: KNAABB-KBB, KNBB-KAABB
+15:35:32 [278/324] KNAABB-KBB: 22,408,032 positions; strong side to move: 47,280 win, 10,778,553 draw, 0 loss; longest mate 31 plies; 701 s moves (all processes) + 70 s solving
+15:35:32 [279/324] KNBB-KAABB: 21,871,908 positions; strong side to move: 47,538 win, 10,593,459 draw, 0 loss; longest mate 1 plies; 716 s moves (all processes) + 12 s solving
+15:36:32   moves 26.1% done, 1,048,821 positions/s, about 1.5 h of moves left; solving: KNAAB-KAAB
+15:37:15 [280/324] KNAAB-KAAB: 20,720,172 positions; strong side to move: 66,129 win, 9,995,553 draw, 0 loss; longest mate 45 plies; 630 s moves (all processes) + 82 s solving
+15:37:32   moves 26.9% done, 1,050,677 positions/s, about 1.5 h of moves left; solving: KNAAB-KABB
+15:38:17 [281/324] KNAB-KAABB: 34,001,628 positions; strong side to move: 67,375 win, 16,473,509 draw, 0 loss; longest mate 1 plies; 1110 s moves (all processes) + 19 s solving
+15:38:32   moves 27.9% done, 1,056,259 positions/s, about 1.4 h of moves left; solving: KNAAB-KABB
+15:38:56 [282/324] KNAAB-KABB: 34,628,724 positions; strong side to move: 10,824 win, 16,778,316 draw, 0 loss; longest mate 35 plies; 1107 s moves (all processes) + 119 s solving
+15:39:32   moves 28.8% done, 1,059,590 positions/s, about 1.4 h of moves left; solving: KNAABB-KAB
+15:40:33   moves 29.8% done, 1,061,574 positions/s, about 1.4 h of moves left; solving: KNAABB-KAB, KNABB-KAAB
+15:41:33   moves 30.5% done, 1,058,257 positions/s, about 1.4 h of moves left; solving: KNAABB-KAB, KNABB-KAAB
+15:41:50 [283/324] KNAABB-KAB: 34,037,307 positions; strong side to move: 1,532,182 win, 14,941,061 draw, 0 loss; longest mate 47 plies; 1080 s moves (all processes) + 170 s solving
+15:42:34   moves 31.3% done, 1,055,595 positions/s, about 1.4 h of moves left; solving: KNABB-KAAB, KNABB-KABB, KRAA-KAABB
+15:42:43 [284/324] KNABB-KAAB: 33,679,356 positions; strong side to move: 115,599 win, 16,240,773 draw, 0 loss; longest mate 43 plies; 1082 s moves (all processes) + 164 s solving
+15:43:34   moves 31.9% done, 1,048,714 positions/s, about 1.4 h of moves left; solving: KNABB-KABB, KRAA-KAABB, KRAABB-KBB
+15:43:35 [285/324] KRAA-KAABB: 8,651,853 positions; strong side to move: 3,174,791 win, 842,692 draw, 0 loss; longest mate 73 plies; 360 s moves (all processes) + 52 s solving
+15:44:29 [286/324] KRAABB-KBB: 21,070,197 positions; strong side to move: 9,487,998 win, 0 draw, 0 loss; longest mate 30 plies; 891 s moves (all processes) + 54 s solving
+15:44:34   moves 32.7% done, 1,047,652 positions/s, about 1.3 h of moves left; solving: KNABB-KABB, KRBB-KAABB, KRAAB-KAAB
+15:45:35   moves 33.5% done, 1,044,769 positions/s, about 1.3 h of moves left; solving: KNABB-KABB, KRBB-KAABB, KRAAB-KAAB
+15:45:43 [287/324] KNABB-KABB: 55,728,342 positions; strong side to move: 15,990 win, 27,005,700 draw, 0 loss; longest mate 35 plies; 1906 s moves (all processes) + 233 s solving
+15:46:32 [288/324] KRBB-KAABB: 20,846,610 positions; strong side to move: 7,742,131 win, 1,873,568 draw, 0 loss; longest mate 69 plies; 925 s moves (all processes) + 123 s solving
+15:46:37   moves 34.1% done, 1,039,470 positions/s, about 1.3 h of moves left; solving: KRAAB-KAAB, KRAAB-KABB
+15:46:47 [289/324] KRAAB-KAAB: 19,832,517 positions; strong side to move: 9,174,027 win, 0 draw, 0 loss; longest mate 38 plies; 848 s moves (all processes) + 63 s solving
+15:47:37   moves 34.9% done, 1,037,844 positions/s, about 1.3 h of moves left; solving: KRAAB-KABB, KRAB-KAABB
+15:48:20 [290/324] KRAAB-KABB: 32,863,823 positions; strong side to move: 15,024,239 win, 0 draw, 0 loss; longest mate 42 plies; 1436 s moves (all processes) + 108 s solving
+15:48:37   moves 35.6% done, 1,034,584 positions/s, about 1.3 h of moves left; solving: KRAB-KAABB, KRAABB-KAB
+15:49:38   moves 36.3% done, 1,031,402 positions/s, about 1.3 h of moves left; solving: KRAB-KAABB, KRAABB-KAB
+15:49:39 [291/324] KRAABB-KAB: 32,224,812 positions; strong side to move: 14,660,748 win, 0 draw, 0 loss; longest mate 22 plies; 1374 s moves (all processes) + 67 s solving
+15:50:30 [292/324] KRAB-KAABB: 32,506,659 positions; strong side to move: 12,022,412 win, 3,023,503 draw, 0 loss; longest mate 80 plies; 1440 s moves (all processes) + 196 s solving
+15:50:39   moves 37.1% done, 1,028,434 positions/s, about 1.3 h of moves left; solving: KRABB-KAAB
+15:51:23 [293/324] KRABB-KAAB: 32,151,597 positions; strong side to move: 14,828,613 win, 0 draw, 0 loss; longest mate 36 plies; 1406 s moves (all processes) + 94 s solving
+15:51:40   moves 37.7% done, 1,023,347 positions/s, about 1.3 h of moves left; solving: -
+15:52:40   moves 38.4% done, 1,020,974 positions/s, about 1.3 h of moves left; solving: KRABB-KABB, KCAA-KAABB, KCAABB-KAA
+15:53:15 [294/324] KCAA-KAABB: 9,042,782 positions; strong side to move: 207,360 win, 4,201,052 draw, 0 loss; longest mate 47 plies; 362 s moves (all processes) + 57 s solving
+15:53:41   moves 39.1% done, 1,017,372 positions/s, about 1.3 h of moves left; solving: KRABB-KABB, KCAABB-KAA, KCBB-KAABB
+15:53:58 [295/324] KCAABB-KAA: 8,846,142 positions; strong side to move: 4,317,195 win, 2,817 draw, 0 loss; longest mate 46 plies; 355 s moves (all processes) + 42 s solving
+15:54:20 [296/324] KCBB-KAABB: 21,899,181 positions; strong side to move: 324,504 win, 10,343,766 draw, 0 loss; longest mate 3 plies; 955 s moves (all processes) + 22 s solving
+15:54:41   moves 39.8% done, 1,013,316 positions/s, about 1.2 h of moves left; solving: KRABB-KABB, KCAABB-KBB
+15:54:55 [297/324] KRABB-KABB: 52,686,909 positions; strong side to move: 23,980,257 win, 0 draw, 0 loss; longest mate 42 plies; 2325 s moves (all processes) + 176 s solving
+15:55:42   moves 40.5% done, 1,011,134 positions/s, about 1.2 h of moves left; solving: KCAABB-KBB, KCAAB-KAAB
+15:56:43   moves 41.2% done, 1,007,529 positions/s, about 1.2 h of moves left; solving: KCAABB-KBB, KCAAB-KAAB, KCAAB-KABB
+15:57:33 [298/324] KCAAB-KAAB: 20,815,384 positions; strong side to move: 1,036,454 win, 9,120,440 draw, 0 loss; longest mate 49 plies; 876 s moves (all processes) + 141 s solving
+15:57:35 [299/324] KCAABB-KBB: 22,929,903 positions; strong side to move: 929,335 win, 10,418,369 draw, 0 loss; longest mate 59 plies; 990 s moves (all processes) + 190 s solving
+15:57:44   moves 41.9% done, 1,005,502 positions/s, about 1.2 h of moves left; solving: KCAAB-KABB
+15:58:45   moves 42.9% done, 1,011,000 positions/s, about 1.2 h of moves left; solving: KCAAB-KABB, KCAB-KAABB
+15:59:45   moves 43.7% done, 1,010,292 positions/s, about 1.2 h of moves left; solving: KCAAB-KABB, KCAB-KAABB, KPAAB-KAABB
+16:00:45   moves 44.4% done, 1,007,566 positions/s, about 1.2 h of moves left; solving: KCAAB-KABB, KCAB-KAABB, KPAAB-KAABB, KCAABB-KAB
+16:01:47   moves 45.1% done, 1,004,047 positions/s, about 1.1 h of moves left; solving: KCAAB-KABB, KCAB-KAABB, KPAAB-KAABB, KCAABB-KAB
+16:02:14 [300/324] KCAAB-KABB: 35,074,354 positions; strong side to move: 538,059 win, 16,696,711 draw, 0 loss; longest mate 53 plies; 1534 s moves (all processes) + 281 s solving
+16:02:24 [301/324] KCAB-KAABB: 34,057,069 positions; strong side to move: 666,541 win, 15,929,784 draw, 0 loss; longest mate 51 plies; 1490 s moves (all processes) + 261 s solving
+16:02:33 [302/324] KPAAB-KAABB: 37,708,473 positions; strong side to move: 12,645 win, 18,353,478 draw, 0 loss; longest mate 1 plies; 1141 s moves (all processes) + 19 s solving
+16:02:47   moves 45.7% done, 1,001,051 positions/s, about 1.1 h of moves left; solving: KCAABB-KAB, KCABB-KAAB
+16:03:47   moves 46.3% done, 996,878 positions/s, about 1.1 h of moves left; solving: KCAABB-KAB, KCABB-KAAB
+16:04:48   moves 47.3% done, 1,000,277 positions/s, about 1.1 h of moves left; solving: KCAABB-KAB, KCABB-KAAB, KCABB-KABB
+16:05:49   moves 48.4% done, 1,005,430 positions/s, about 1.1 h of moves left; solving: KCAABB-KAB, KCABB-KAAB, KCABB-KABB, KPAABB-KAAB
+16:06:49   moves 49.3% done, 1,007,761 positions/s, about 1.1 h of moves left; solving: KCAABB-KAB, KCABB-KAAB, KCABB-KABB, KPAABB-KAAB
+16:06:51 [303/324] KCAABB-KAB: 34,602,423 positions; strong side to move: 2,848,371 win, 14,189,988 draw, 0 loss; longest mate 52 plies; 1506 s moves (all processes) + 267 s solving
+16:07:29 [304/324] KCABB-KAAB: 33,816,537 positions; strong side to move: 1,629,666 win, 14,863,887 draw, 0 loss; longest mate 61 plies; 1473 s moves (all processes) + 296 s solving
+16:07:49   moves 50.2% done, 1,011,021 positions/s, about 1.0 h of moves left; solving: KCABB-KABB, KPAABB-KAAB, KPAABB-KABB
+16:08:33 [305/324] KPAABB-KAAB: 37,775,142 positions; strong side to move: 16,545 win, 18,376,392 draw, 0 loss; longest mate 15 plies; 1129 s moves (all processes) + 63 s solving
+16:08:50   moves 51.2% done, 1,014,107 positions/s, about 1.0 h of moves left; solving: KCABB-KABB, KPAABB-KABB
+16:08:58 [306/324] KPAABB-KABB: 62,875,731 positions; strong side to move: 0 win, 30,544,116 draw, 0 loss; longest mate 0 plies; 1968 s moves (all processes) + 25 s solving
+16:09:29 [307/324] KPABB-KAABB: 60,728,163 positions; strong side to move: 22,095 win, 29,547,786 draw, 0 loss; longest mate 1 plies; 1924 s moves (all processes) + 31 s solving
+16:09:50   moves 52.2% done, 1,017,730 positions/s, about 1.0 h of moves left; solving: KCABB-KABB
+16:10:50   moves 53.2% done, 1,022,253 positions/s, about 1.0 h of moves left; solving: KCABB-KABB, KNAAB-KAABB
+16:11:19 [308/324] KNAAB-KAABB: 61,224,414 positions; strong side to move: 102,027 win, 29,666,622 draw, 0 loss; longest mate 1 plies; 2040 s moves (all processes) + 34 s solving
+16:11:50   moves 54.3% done, 1,027,249 positions/s, about 0.9 h of moves left; solving: KCABB-KABB
+16:12:35 [309/324] KCABB-KABB: 56,456,571 positions; strong side to move: 494,921 win, 27,254,998 draw, 0 loss; longest mate 43 plies; 2543 s moves (all processes) + 344 s solving
+16:12:51   moves 55.3% done, 1,030,560 positions/s, about 0.9 h of moves left; solving: KNAABB-KAAB
+16:13:52   moves 56.2% done, 1,031,262 positions/s, about 0.9 h of moves left; solving: KNAABB-KAAB
+16:14:52   moves 57.2% done, 1,034,477 positions/s, about 0.9 h of moves left; solving: KNAABB-KAAB
+16:15:52   moves 57.9% done, 1,032,593 positions/s, about 0.9 h of moves left; solving: KNAABB-KAAB, KNAABB-KABB
+16:16:53   moves 58.9% done, 1,034,935 positions/s, about 0.8 h of moves left; solving: KNAABB-KAAB, KNAABB-KABB
+16:16:54 [310/324] KNAABB-KAAB: 60,398,154 positions; strong side to move: 183,561 win, 29,133,048 draw, 0 loss; longest mate 45 plies; 1986 s moves (all processes) + 259 s solving
+16:17:53   moves 59.7% done, 1,035,315 positions/s, about 0.8 h of moves left; solving: KNAABB-KABB
+16:18:54   moves 60.5% done, 1,034,383 positions/s, about 0.8 h of moves left; solving: KNAABB-KABB
+16:19:55   moves 61.3% done, 1,034,562 positions/s, about 0.8 h of moves left; solving: KNAABB-KABB
+16:20:55   moves 62.2% done, 1,034,737 positions/s, about 0.8 h of moves left; solving: KNAABB-KABB
+16:21:56   moves 62.9% done, 1,033,719 positions/s, about 0.8 h of moves left; solving: KNAABB-KABB, KRAAB-KAABB
+16:22:01 [311/324] KNAABB-KABB: 100,655,442 positions; strong side to move: 27,060 win, 48,751,545 draw, 0 loss; longest mate 35 plies; 3466 s moves (all processes) + 373 s solving
+16:22:56   moves 63.7% done, 1,032,951 positions/s, about 0.7 h of moves left; solving: KRAAB-KAABB, KNABB-KAABB
+16:22:58 [312/324] KNABB-KAABB: 99,291,654 positions; strong side to move: 186,186 win, 48,096,141 draw, 0 loss; longest mate 1 plies; 3542 s moves (all processes) + 56 s solving
+16:23:56   moves 64.5% done, 1,031,852 positions/s, about 0.7 h of moves left; solving: KRAAB-KAABB
+16:24:58   moves 65.3% done, 1,032,202 positions/s, about 0.7 h of moves left; solving: KRAAB-KAABB, KRAABB-KAAB
+16:26:00   moves 65.9% done, 1,028,553 positions/s, about 0.7 h of moves left; solving: KRAAB-KAABB, KRAABB-KAAB
+16:27:00   moves 66.8% done, 1,028,522 positions/s, about 0.7 h of moves left; solving: KRAAB-KAABB, KRAABB-KAAB
+16:27:08 [313/324] KRAABB-KAAB: 57,833,451 positions; strong side to move: 26,751,906 win, 0 draw, 0 loss; longest mate 38 plies; 2587 s moves (all processes) + 191 s solving
+16:27:53 [314/324] KRAAB-KAABB: 58,713,711 positions; strong side to move: 21,290,363 win, 5,967,583 draw, 0 loss; longest mate 86 plies; 2645 s moves (all processes) + 380 s solving
+16:28:00   moves 67.3% done, 1,024,350 positions/s, about 0.7 h of moves left; solving: -
+16:29:00   moves 68.1% done, 1,024,577 positions/s, about 0.7 h of moves left; solving: KRAABB-KABB
+16:30:00   moves 68.8% done, 1,022,163 positions/s, about 0.6 h of moves left; solving: KRAABB-KABB
+16:31:00   moves 69.5% done, 1,020,574 positions/s, about 0.6 h of moves left; solving: KRAABB-KABB
+16:32:00   moves 70.1% done, 1,017,987 positions/s, about 0.6 h of moves left; solving: KRAABB-KABB
+16:33:00 [315/324] KRAABB-KABB: 95,544,789 positions; strong side to move: 43,667,952 win, 0 draw, 0 loss; longest mate 44 plies; 4366 s moves (all processes) + 299 s solving
+16:33:00   moves 70.9% done, 1,016,923 positions/s, about 0.6 h of moves left; solving: KRABB-KAABB
+16:34:00   moves 71.7% done, 1,017,317 positions/s, about 0.6 h of moves left; solving: KRABB-KAABB
+16:35:01   moves 72.5% done, 1,017,013 positions/s, about 0.6 h of moves left; solving: KRABB-KAABB
+16:36:01   moves 73.3% done, 1,016,482 positions/s, about 0.6 h of moves left; solving: KRABB-KAABB
+16:37:01   moves 74.0% done, 1,016,136 positions/s, about 0.5 h of moves left; solving: KRABB-KAABB
+16:38:01   moves 75.2% done, 1,021,258 positions/s, about 0.5 h of moves left; solving: KRABB-KAABB
+16:39:01   moves 76.3% done, 1,024,716 positions/s, about 0.5 h of moves left; solving: KRABB-KAABB
+16:40:02   moves 77.2% done, 1,025,586 positions/s, about 0.5 h of moves left; solving: KRABB-KAABB
+16:41:03   moves 78.0% done, 1,026,085 positions/s, about 0.4 h of moves left; solving: KRABB-KAABB
+16:42:03   moves 78.6% done, 1,022,692 positions/s, about 0.4 h of moves left; solving: KRABB-KAABB
+16:42:12 [316/324] KRABB-KAABB: 94,961,727 positions; strong side to move: 34,725,068 win, 9,227,332 draw, 0 loss; longest mate 80 plies; 4358 s moves (all processes) + 552 s solving
+16:43:03   moves 79.4% done, 1,022,084 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:44:04   moves 79.9% done, 1,018,768 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:45:04   moves 80.6% done, 1,016,961 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:46:04   moves 81.3% done, 1,015,878 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:47:04   moves 82.0% done, 1,013,858 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:48:05   moves 82.6% done, 1,012,222 positions/s, about 0.4 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:49:05   moves 83.5% done, 1,012,605 positions/s, about 0.3 h of moves left; solving: KCAAB-KAABB, KCAABB-KAAB
+16:49:48 [317/324] KCAAB-KAABB: 61,369,220 positions; strong side to move: 1,300,014 win, 28,613,441 draw, 0 loss; longest mate 47 plies; 2694 s moves (all processes) + 455 s solving
+16:50:07   moves 84.7% done, 1,016,749 positions/s, about 0.3 h of moves left; solving: KCAABB-KAAB, KPAABB-KAABB
+16:50:50 [318/324] KPAABB-KAABB: 110,293,119 positions; strong side to move: 33,975 win, 53,683,524 draw, 0 loss; longest mate 1 plies; 3538 s moves (all processes) + 61 s solving
+16:51:00 [319/324] KCAABB-KAAB: 60,690,714 positions; strong side to move: 3,020,912 win, 26,588,257 draw, 0 loss; longest mate 57 plies; 2647 s moves (all processes) + 528 s solving
+16:51:07   moves 85.4% done, 1,016,373 positions/s, about 0.3 h of moves left; solving: KCAABB-KABB
+16:52:08   moves 86.4% done, 1,018,309 positions/s, about 0.3 h of moves left; solving: KCAABB-KABB
+16:53:08   moves 87.6% done, 1,022,542 positions/s, about 0.3 h of moves left; solving: KCAABB-KABB
+16:54:09   moves 88.3% done, 1,021,217 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+16:55:09   moves 89.2% done, 1,022,319 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+16:56:10   moves 90.2% done, 1,023,697 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+16:57:11   moves 90.9% done, 1,022,750 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+16:58:12   moves 91.5% done, 1,020,631 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+16:59:12   moves 92.5% done, 1,022,477 positions/s, about 0.2 h of moves left; solving: KCAABB-KABB
+17:00:12   moves 93.4% done, 1,023,199 positions/s, about 0.1 h of moves left; solving: KCAABB-KABB
+17:01:15   moves 93.9% done, 1,019,811 positions/s, about 0.1 h of moves left; solving: KCAABB-KABB
+17:03:41 [320/324] KCAABB-KABB: 101,985,516 positions; strong side to move: 1,302,242 win, 48,806,437 draw, 0 loss; longest mate 49 plies; 4636 s moves (all processes) + 760 s solving
+17:15:16 [321/324] KCABB-KAABB: 99,474,885 positions; strong side to move: 1,829,884 win, 46,635,674 draw, 0 loss; longest mate 55 plies; 4579 s moves (all processes) + 695 s solving
+17:15:18   moves 94.3% done, 913,611 positions/s, about 0.1 h of moves left; solving: KNAABB-KAABB
+17:16:18   moves 95.3% done, 916,342 positions/s, about 0.1 h of moves left; solving: KNAABB-KAABB
+17:17:00 [322/324] KNAABB-KAABB: 177,930,612 positions; strong side to move: 279,270 win, 86,197,482 draw, 0 loss; longest mate 1 plies; 6397 s moves (all processes) + 103 s solving
+17:17:19   moves 96.2% done, 917,377 positions/s, about 0.1 h of moves left; solving: KRAABB-KAABB
+17:18:22   moves 96.8% done, 915,565 positions/s, about 0.1 h of moves left; solving: KRAABB-KAABB
+17:19:22   moves 97.5% done, 915,754 positions/s, about 0.1 h of moves left; solving: KRAABB-KAABB
+17:20:23   moves 98.4% done, 917,418 positions/s, about 0.0 h of moves left; solving: KRAABB-KAABB
+17:21:25   moves 99.2% done, 917,844 positions/s, about 0.0 h of moves left; solving: KRAABB-KAABB
+17:22:25   moves 99.7% done, 915,643 positions/s, about 0.0 h of moves left; solving: KRAABB-KAABB
+17:35:05 [323/324] KRAABB-KAABB: 170,675,433 positions; strong side to move: 61,128,999 win, 18,092,574 draw, 0 loss; longest mate 86 plies; 7842 s moves (all processes) + 1084 s solving
+17:55:25 [324/324] KCAABB-KAABB: 178,398,978 positions; strong side to move: 3,475,981 win, 83,469,137 draw, 0 loss; longest mate 51 plies; 8138 s moves (all processes) + 1221 s solving
+17:55:25 --- all done in 2.8 h

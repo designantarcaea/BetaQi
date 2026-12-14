@@ -1,0 +1,17 @@
+{
+ "key": "KRAABB-KAAB",
+ "version": 1,
+ "slots": 142884000,
+ "legal": 57833451,
+ "moves": 677313702,
+ "red_to_move": {
+  "win": 26751906,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 38,
+ "seconds": {
+  "moves": 2587.3,
+  "solve": 191.0
+ }
+}

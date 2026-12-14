@@ -1,0 +1,17 @@
+{
+ "key": "KPB-KABB",
+ "version": 1,
+ "slots": 4365900,
+ "legal": 2509920,
+ "moves": 15884346,
+ "red_to_move": {
+  "win": 0,
+  "draw": 1218393,
+  "loss": 0
+ },
+ "longest_mate": 0,
+ "seconds": {
+  "moves": 63.3,
+  "solve": 0.7
+ }
+}

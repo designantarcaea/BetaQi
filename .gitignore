@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local settings and shortcuts
+.claude/
+.vscode/
+*.lnk
+
+# Unrelated scratch files
+_f.py
+__claude/
+
+# Build output of PyInstaller (BetaQi.exe is a GitHub Release asset, not in the repo)
+build/
+dist/
+*.exe
+
+# Endgame tablebases: 7.5 GB, single files up to 430 MB (GitHub limit is 100 MB).
+# Rebuild with:  py -3.12 tablebase.py build
+# The small .json descriptions and the build log are kept as a record.
+tablebases/*.npy
+
+# Training data: networks of every generation and self-play games (3 GB).
+# Kept: the logs, the evaluation script and the final networks in the project root.
+al1s_training/*.npz
+al1s_training_gpu/*.npz
+al1s_training_gpu/*.pt
+
+# Paper rendering output
+paper_al1s_draft/render*/

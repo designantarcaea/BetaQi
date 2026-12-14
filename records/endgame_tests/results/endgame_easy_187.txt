@@ -1,0 +1,10 @@
+﻿code from <project> | AL-1S network <project>\al1s_training_gpu\net_gen_187.npz | tablebases off
+al1s   R vs K (单车胜光将)               -> WIN  stalemate (no legal moves) after 3 plies (0 s)
+al1s   R vs 2A (车胜双士)               -> WIN  stalemate (no legal moves) after 1 plies (0 s)
+al1s   R vs N (车胜单马)                -> WIN  stalemate (no legal moves) after 7 plies (0 s)
+al1s   high P vs K (高兵胜单将)          -> WIN  stalemate (no legal moves) after 5 plies (0 s)
+al1s   N vs K (单马胜光将)               -> WIN  stalemate (no legal moves) after 7 plies (0 s)
+al1s   C+A vs K (炮仕胜单将)             -> WIN  checkmate after 17 plies (6 s)
+al1s   R+P vs A+B (车兵胜单士象)          -> WIN  stalemate (no legal moves) after 11 plies (4 s)
+al1s   R vs 2B (车胜双象)               -> WIN  stalemate (no legal moves) after 23 plies (11 s)
+al1s: 8/8 must-win endgames won

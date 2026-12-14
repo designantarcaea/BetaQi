@@ -1,0 +1,10 @@
+﻿code from <development copy>
+arona  R vs K (单车胜光将)               -> WIN  stalemate (no legal moves) after 3 plies (0 s)
+arona  R vs 2A (车胜双士)               -> WIN  stalemate (no legal moves) after 1 plies (0 s)
+arona  R vs N (车胜单马)                -> WIN  checkmate after 7 plies (0 s)
+arona  high P vs K (高兵胜单将)          -> WIN  stalemate (no legal moves) after 5 plies (0 s)
+arona  N vs K (单马胜光将)               -> WIN  stalemate (no legal moves) after 7 plies (0 s)
+arona  R vs 2B (车胜双象)               -> WIN  checkmate after 19 plies (5 s)
+arona  R+P vs A+B (车兵胜单士象)          -> WIN  checkmate after 11 plies (1 s)
+arona  C+A vs K (炮仕胜单将)             -> WIN  checkmate after 21 plies (8 s)
+arona: 8/8 must-win endgames won

@@ -1,0 +1,8 @@
+﻿code from <development copy>
+al1s   R+N vs full (车马胜士象全)         -> WIN  checkmate after 9 plies (2 s)
+al1s   R+C vs full (车炮胜士象全)         -> WIN  stalemate (no legal moves) after 25 plies (21 s)
+al1s   R+2P vs full (车双兵胜士象全)       -> WIN  checkmate after 19 plies (16 s)
+al1s   2R vs full (双车胜士象全)          -> WIN  stalemate (no legal moves) after 65 plies (68 s)
+al1s   Black without a Chariot (少一车) -> WIN  checkmate after 67 plies (70 s)
+al1s   Black without N+C (少马炮)      -> WIN  checkmate after 61 plies (64 s)
+al1s: 6/6 must-win endgames won

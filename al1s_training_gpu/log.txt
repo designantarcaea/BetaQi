@@ -1,0 +1,444 @@
+20:52:22 --- speed on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+20:52:22 speed test: 12 processes x 128 games, 400 simulations per move, 60 seconds on NVIDIA GeForce RTX 5080 Laptop GPU
+20:54:56 speed test: 23 games (red 12, black 11, draw 0, resigned 0), average 10 plies; 52,198 simulations/s, 126 positions per GPU call
+21:07:42 --- speed on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+21:07:42 speed test: 12 processes x 128 games, 400 simulations per move, 90 seconds on NVIDIA GeForce RTX 5080 Laptop GPU
+21:09:14 speed test: 53,840 simulations/s, 126 positions per GPU call; GPU memory in use 1.2 of 15.9 GB (0 games finished: a game takes several minutes, so few end in a test)
+21:18:35 --- speed on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+21:18:35 speed test: 18 processes x 128 games, 400 simulations per move, 90 seconds on NVIDIA GeForce RTX 5080 Laptop GPU
+21:20:07 speed test: 63,700 simulations/s, 108 positions per GPU call; GPU memory in use 1.2 of 15.9 GB (2 games finished: a game takes several minutes, so few end in a test)
+21:23:05 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+21:23:06 pretraining on the games in D:\Claude-Work\vscode\BetaQi\al1s_training (110 files)
+21:23:07 1,333,608 positions; 1,306,936 for training, 26,672 for checking
+21:24:02 epoch 1/8: training policy loss 2.755, value loss 0.1764 | checking: policy loss 2.697, value loss 0.2595, same favourite move 35%
+21:24:54 epoch 2/8: training policy loss 2.673, value loss 0.1568 | checking: policy loss 2.660, value loss 0.1564, same favourite move 36%
+21:25:46 epoch 3/8: training policy loss 2.651, value loss 0.1528 | checking: policy loss 2.644, value loss 0.1580, same favourite move 37%
+21:26:38 epoch 4/8: training policy loss 2.636, value loss 0.1491 | checking: policy loss 2.634, value loss 0.1809, same favourite move 38%
+21:27:30 epoch 5/8: training policy loss 2.624, value loss 0.1451 | checking: policy loss 2.628, value loss 0.1480, same favourite move 38%
+21:28:22 epoch 6/8: training policy loss 2.612, value loss 0.1409 | checking: policy loss 2.621, value loss 0.1699, same favourite move 38%
+21:29:14 epoch 7/8: training policy loss 2.603, value loss 0.1365 | checking: policy loss 2.618, value loss 0.1514, same favourite move 38%
+21:30:06 epoch 8/8: training policy loss 2.596, value loss 0.1328 | checking: policy loss 2.617, value loss 0.1461, same favourite move 39%
+21:30:06 pretrained network saved; numpy copy differs from PyTorch by at most 7.1e-07
+21:30:06 self-play until 08:00 with 18 processes x 128 games, 400 simulations per move (games go on across generations; the network is updated every 10 minutes)
+21:40:07 generation 1: 764 games (red 374, black 263, draw 127, resigned 134), average 55 plies; 63,093 simulations/s, 124 positions per GPU call
+21:40:23   trained 165 steps on 1,261,724 positions (42,301 new): policy loss 2.556, value loss 0.1398
+21:50:24 generation 2: 1719 games (red 750, black 536, draw 433, resigned 400), average 85 plies; 63,194 simulations/s, 120 positions per GPU call
+21:51:16   trained 575 steps on 1,408,926 positions (147,202 new): policy loss 2.549, value loss 0.1414
+22:01:17 generation 3: 1749 games (red 739, black 588, draw 422, resigned 355), average 96 plies; 62,285 simulations/s, 120 positions per GPU call
+22:02:46   trained 659 steps on 1,509,223 positions (168,894 new): policy loss 2.524, value loss 0.1403
+22:03:15 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+22:03:15 checkpoint found: going on from it
+22:03:16 self-play until 06:50 with 18 processes x 128 games, 400 simulations per move (games go on across generations; the network is updated every 10 minutes)
+22:13:17 generation 4: 728 games (red 336, black 288, draw 104, resigned 167), average 53 plies; 60,325 simulations/s, 124 positions per GPU call
+22:13:37   trained 151 steps on 1,500,933 positions (38,808 new): policy loss 2.506, value loss 0.1419
+22:23:38 generation 5: 1672 games (red 705, black 555, draw 412, resigned 423), average 85 plies; 62,840 simulations/s, 120 positions per GPU call
+22:24:56   trained 557 steps on 1,501,789 positions (142,774 new): policy loss 2.486, value loss 0.1406
+22:34:57 generation 6: 1718 games (red 720, black 607, draw 391, resigned 466), average 95 plies; 61,347 simulations/s, 120 positions per GPU call
+22:36:29   trained 637 steps on 1,522,821 positions (163,310 new): policy loss 2.456, value loss 0.1397
+22:46:30 generation 7: 1728 games (red 693, black 598, draw 437, resigned 448), average 100 plies; 59,967 simulations/s, 120 positions per GPU call
+22:48:12   trained 678 steps on 1,500,935 positions (173,773 new): policy loss 2.419, value loss 0.1373
+22:58:19 generation 8: 1790 games (red 730, black 585, draw 475, resigned 427), average 104 plies; 58,995 simulations/s, 120 positions per GPU call
+23:00:07   trained 729 steps on 1,516,835 positions (186,633 new): policy loss 2.388, value loss 0.1338
+23:10:14 generation 9: 1791 games (red 732, black 572, draw 487, resigned 457), average 102 plies; 59,041 simulations/s, 120 positions per GPU call
+23:12:01   trained 712 steps on 1,507,301 positions (182,314 new): policy loss 2.352, value loss 0.1299
+23:22:08 generation 10: 1850 games (red 723, black 574, draw 553, resigned 483), average 101 plies; 58,507 simulations/s, 119 positions per GPU call
+23:23:55   trained 728 steps on 1,504,076 positions (186,554 new): policy loss 2.311, value loss 0.1252
+23:33:56 generation 11: 1838 games (red 725, black 551, draw 562, resigned 440), average 104 plies; 59,145 simulations/s, 119 positions per GPU call
+23:35:48   trained 750 steps on 1,501,069 positions (192,162 new): policy loss 2.279, value loss 0.1211
+23:45:51 generation 12: 1821 games (red 756, black 581, draw 484, resigned 487), average 99 plies; 58,784 simulations/s, 120 positions per GPU call
+23:47:35   trained 703 steps on 1,505,357 positions (180,000 new): policy loss 2.254, value loss 0.1199
+23:57:40 generation 13: 1833 games (red 728, black 557, draw 548, resigned 446), average 102 plies; 59,661 simulations/s, 119 positions per GPU call
+23:59:25   trained 735 steps on 1,507,343 positions (188,209 new): policy loss 2.235, value loss 0.1166
+00:09:28 generation 14: 1972 games (red 753, black 617, draw 602, resigned 526), average 103 plies; 62,370 simulations/s, 119 positions per GPU call
+00:11:20   trained 796 steps on 1,503,616 positions (203,975 new): policy loss 2.209, value loss 0.1152
+00:21:21 generation 15: 1931 games (red 780, black 590, draw 561, resigned 494), average 99 plies; 62,441 simulations/s, 119 positions per GPU call
+00:23:06   trained 745 steps on 1,500,392 positions (190,810 new): policy loss 2.186, value loss 0.1146
+00:33:14 generation 16: 1984 games (red 785, black 596, draw 603, resigned 547), average 101 plies; 62,368 simulations/s, 119 positions per GPU call
+00:35:04   trained 781 steps on 1,504,176 positions (200,047 new): policy loss 2.158, value loss 0.1138
+00:45:09 generation 17: 1943 games (red 784, black 560, draw 599, resigned 454), average 100 plies; 62,270 simulations/s, 119 positions per GPU call
+00:46:56   trained 763 steps on 1,505,395 positions (195,463 new): policy loss 2.134, value loss 0.1137
+00:57:01 generation 18: 1998 games (red 757, black 580, draw 661, resigned 528), average 104 plies; 62,377 simulations/s, 118 positions per GPU call
+00:58:56   trained 815 steps on 1,506,024 positions (208,890 new): policy loss 2.112, value loss 0.1141
+01:09:04 generation 19: 2042 games (red 754, black 590, draw 698, resigned 544), average 104 plies; 61,888 simulations/s, 118 positions per GPU call
+01:11:00   trained 830 steps on 1,504,264 positions (212,719 new): policy loss 2.092, value loss 0.1131
+01:21:01 generation 20: 1927 games (red 754, black 542, draw 631, resigned 472), average 105 plies; 62,147 simulations/s, 118 positions per GPU call
+01:22:52   trained 789 steps on 1,506,492 positions (202,035 new): policy loss 2.066, value loss 0.1127
+01:33:00 generation 21: 1961 games (red 771, black 616, draw 574, resigned 534), average 101 plies; 62,410 simulations/s, 119 positions per GPU call
+01:34:50   trained 778 steps on 1,500,147 positions (199,398 new): policy loss 2.043, value loss 0.1125
+01:44:57 generation 22: 2016 games (red 768, black 541, draw 707, resigned 518), average 105 plies; 61,838 simulations/s, 118 positions per GPU call
+01:46:55   trained 831 steps on 1,509,739 positions (212,887 new): policy loss 2.028, value loss 0.1103
+01:57:01 generation 23: 2041 games (red 764, black 590, draw 687, resigned 534), average 103 plies; 61,617 simulations/s, 118 positions per GPU call
+01:58:56   trained 826 steps on 1,507,570 positions (211,475 new): policy loss 2.009, value loss 0.1094
+02:08:58 generation 24: 2079 games (red 795, black 600, draw 684, resigned 545), average 102 plies; 62,063 simulations/s, 118 positions per GPU call
+02:10:53   trained 828 steps on 1,502,983 positions (212,071 new): policy loss 1.991, value loss 0.1095
+02:20:54 generation 25: 2002 games (red 735, black 567, draw 700, resigned 469), average 103 plies; 62,075 simulations/s, 118 positions per GPU call
+02:22:47   trained 810 steps on 1,500,701 positions (207,459 new): policy loss 1.971, value loss 0.1091
+02:32:50 generation 26: 1928 games (red 720, black 528, draw 680, resigned 539), average 106 plies; 62,118 simulations/s, 118 positions per GPU call
+02:34:41   trained 797 steps on 1,512,988 positions (204,203 new): policy loss 1.960, value loss 0.1088
+02:44:42 generation 27: 1935 games (red 677, black 549, draw 709, resigned 496), average 111 plies; 62,507 simulations/s, 118 positions per GPU call
+02:46:40   trained 841 steps on 1,510,524 positions (215,526 new): policy loss 1.950, value loss 0.1079
+02:56:46 generation 28: 1884 games (red 680, black 533, draw 671, resigned 539), average 105 plies; 62,019 simulations/s, 118 positions per GPU call
+02:58:34   trained 772 steps on 1,507,506 positions (197,797 new): policy loss 1.939, value loss 0.1067
+03:08:41 generation 29: 1893 games (red 671, black 491, draw 731, resigned 483), average 114 plies; 62,085 simulations/s, 118 positions per GPU call
+03:10:39   trained 842 steps on 1,510,500 positions (215,585 new): policy loss 1.924, value loss 0.1058
+03:20:40 generation 30: 1918 games (red 666, black 521, draw 731, resigned 487), average 110 plies; 62,354 simulations/s, 118 positions per GPU call
+03:22:36   trained 826 steps on 1,507,449 positions (211,517 new): policy loss 1.912, value loss 0.1053
+03:32:42 generation 31: 1938 games (red 673, black 524, draw 741, resigned 511), average 111 plies; 62,093 simulations/s, 118 positions per GPU call
+03:34:40   trained 843 steps on 1,501,249 positions (216,050 new): policy loss 1.906, value loss 0.1038
+03:44:47 generation 32: 1968 games (red 711, black 511, draw 746, resigned 513), average 112 plies; 62,018 simulations/s, 118 positions per GPU call
+03:46:48   trained 860 steps on 1,504,078 positions (220,257 new): policy loss 1.902, value loss 0.1020
+03:56:55 generation 33: 1894 games (red 646, black 530, draw 718, resigned 518), average 112 plies; 61,813 simulations/s, 118 positions per GPU call
+03:58:52   trained 829 steps on 1,512,357 positions (212,398 new): policy loss 1.896, value loss 0.1008
+04:08:59 generation 34: 1853 games (red 673, black 473, draw 707, resigned 472), average 113 plies; 62,195 simulations/s, 118 positions per GPU call
+04:10:55   trained 816 steps on 1,508,924 positions (209,010 new): policy loss 1.892, value loss 0.1000
+04:21:02 generation 35: 1856 games (red 626, black 503, draw 727, resigned 490), average 115 plies; 62,042 simulations/s, 118 positions per GPU call
+04:22:59   trained 832 steps on 1,508,465 positions (213,172 new): policy loss 1.890, value loss 0.0996
+04:33:05 generation 36: 1920 games (red 680, black 531, draw 709, resigned 553), average 110 plies; 62,190 simulations/s, 118 positions per GPU call
+04:35:03   trained 830 steps on 1,506,374 positions (212,709 new): policy loss 1.884, value loss 0.0996
+04:45:05 generation 37: 1902 games (red 631, black 542, draw 729, resigned 490), average 113 plies; 62,329 simulations/s, 118 positions per GPU call
+04:47:03   trained 840 steps on 1,509,165 positions (215,159 new): policy loss 1.885, value loss 0.0987
+04:57:11 generation 38: 1834 games (red 618, black 490, draw 726, resigned 475), average 111 plies; 61,722 simulations/s, 118 positions per GPU call
+04:59:03   trained 798 steps on 1,500,064 positions (204,338 new): policy loss 1.879, value loss 0.0984
+05:09:10 generation 39: 1833 games (red 593, black 483, draw 757, resigned 467), average 116 plies; 62,428 simulations/s, 118 positions per GPU call
+05:11:08   trained 832 steps on 1,506,677 positions (213,143 new): policy loss 1.876, value loss 0.0975
+05:21:10 generation 40: 1907 games (red 648, black 510, draw 749, resigned 459), average 116 plies; 62,506 simulations/s, 118 positions per GPU call
+05:23:12   trained 865 steps on 1,500,719 positions (221,628 new): policy loss 1.876, value loss 0.0974
+05:33:16 generation 41: 1889 games (red 661, black 518, draw 710, resigned 502), average 113 plies; 61,738 simulations/s, 118 positions per GPU call
+05:35:12   trained 832 steps on 1,504,983 positions (213,187 new): policy loss 1.875, value loss 0.0964
+05:45:18 generation 42: 1904 games (red 640, black 485, draw 779, resigned 521), average 115 plies; 62,151 simulations/s, 118 positions per GPU call
+05:47:18   trained 856 steps on 1,510,349 positions (219,269 new): policy loss 1.868, value loss 0.0963
+05:57:25 generation 43: 1856 games (red 611, black 486, draw 759, resigned 490), average 114 plies; 61,953 simulations/s, 118 positions per GPU call
+05:59:21   trained 828 steps on 1,511,139 positions (211,979 new): policy loss 1.867, value loss 0.0962
+06:09:22 generation 44: 1847 games (red 628, black 490, draw 729, resigned 474), average 115 plies; 62,215 simulations/s, 118 positions per GPU call
+06:11:19   trained 831 steps on 1,507,939 positions (212,879 new): policy loss 1.860, value loss 0.0965
+06:21:26 generation 45: 1808 games (red 609, black 495, draw 704, resigned 489), average 118 plies; 61,843 simulations/s, 118 positions per GPU call
+06:23:23   trained 836 steps on 1,506,155 positions (214,070 new): policy loss 1.861, value loss 0.0967
+06:33:30 generation 46: 1861 games (red 621, black 509, draw 731, resigned 480), average 119 plies; 62,116 simulations/s, 118 positions per GPU call
+06:35:31   trained 864 steps on 1,502,879 positions (221,219 new): policy loss 1.859, value loss 0.0973
+06:45:38 generation 47: 1845 games (red 662, black 516, draw 667, resigned 538), average 116 plies; 62,160 simulations/s, 119 positions per GPU call
+06:47:36   trained 835 steps on 1,506,379 positions (213,776 new): policy loss 1.853, value loss 0.0976
+06:47:44 self-play finished; the newest network is D:\Claude-Work\vscode\BetaQi\al1s_training_gpu\al1s_v2.npz
+06:47:44 test: the new network against the one in al1s_weights.npz
+06:49:52 match al1s_v2.npz vs al1s_weights.npz, 400 simulations each: 40 wins, 0 draws, 0 losses -> 100%
+06:49:52 done. Tell Claude, or test it yourself; al1s_v2.npz is not installed yet.
+10:41:23 match net_gen_047.npz vs net_gen_035.npz, 400 simulations each: 20 wins, 12 draws, 8 losses -> 65%
+10:52:29 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+10:52:29 checkpoint found: going on from it
+10:52:30 self-play until 11:30 with 18 processes x 128 games, 400 simulations per move (games go on across generations; the network is updated every 10 minutes)
+11:02:31 generation 48: 1153 games (red 446, black 331, draw 376, resigned 378), average 59 plies; 64,440 simulations/s, 121 positions per GPU call
+11:03:15   trained 268 steps on 1,504,281 positions (68,822 new): policy loss 1.837, value loss 0.0991
+11:13:16 generation 49: 1825 games (red 693, black 529, draw 603, resigned 563), average 89 plies; 65,028 simulations/s, 119 positions per GPU call
+11:14:42   trained 638 steps on 1,512,861 positions (163,514 new): policy loss 1.835, value loss 0.1014
+12:33:22 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+12:33:22 checkpoint found: going on from it
+12:33:24 self-play until 22:50 with 18 processes x 128 games, 400 simulations per move (games go on across generations; the network is updated every 10 minutes)
+12:43:25 generation 50: 1194 games (red 456, black 403, draw 335, resigned 376), average 59 plies; 65,783 simulations/s, 122 positions per GPU call
+12:44:11   trained 277 steps on 1,511,063 positions (70,965 new): policy loss 1.823, value loss 0.1036
+12:54:11 generation 51: 1736 games (red 691, black 486, draw 559, resigned 542), average 90 plies; 63,733 simulations/s, 119 positions per GPU call
+12:55:36   trained 614 steps on 1,500,248 positions (157,392 new): policy loss 1.819, value loss 0.1059
+13:05:37 generation 52: 1695 games (red 609, black 486, draw 600, resigned 525), average 107 plies; 63,218 simulations/s, 118 positions per GPU call
+13:07:16   trained 707 steps on 1,503,709 positions (181,072 new): policy loss 1.810, value loss 0.1071
+13:17:17 generation 53: 1809 games (red 615, black 445, draw 749, resigned 484), average 117 plies; 63,235 simulations/s, 118 positions per GPU call
+13:19:13   trained 826 steps on 1,502,295 positions (211,465 new): policy loss 1.806, value loss 0.1068
+13:29:15 generation 54: 1855 games (red 615, black 480, draw 760, resigned 532), average 119 plies; 62,647 simulations/s, 118 positions per GPU call
+13:31:15   trained 866 steps on 1,510,085 positions (221,860 new): policy loss 1.802, value loss 0.1063
+13:41:17 generation 55: 1920 games (red 649, black 499, draw 772, resigned 505), average 118 plies; 62,532 simulations/s, 118 positions per GPU call
+13:43:21   trained 889 steps on 1,507,108 positions (227,797 new): policy loss 1.795, value loss 0.1060
+13:53:21 generation 56: 1855 games (red 636, black 472, draw 747, resigned 497), average 115 plies; 62,630 simulations/s, 118 positions per GPU call
+13:55:18   trained 831 steps on 1,503,615 positions (212,938 new): policy loss 1.793, value loss 0.1046
+14:05:26 generation 57: 1951 games (red 646, black 480, draw 825, resigned 582), average 114 plies; 62,610 simulations/s, 118 positions per GPU call
+14:07:28   trained 872 steps on 1,503,215 positions (223,486 new): policy loss 1.807, value loss 0.0997
+14:17:28 generation 58: 1941 games (red 604, black 509, draw 828, resigned 535), average 115 plies; 62,326 simulations/s, 118 positions per GPU call
+14:19:29   trained 877 steps on 1,503,197 positions (224,579 new): policy loss 1.819, value loss 0.0948
+14:29:30 generation 59: 1883 games (red 618, black 472, draw 793, resigned 544), average 118 plies; 64,062 simulations/s, 118 positions per GPU call
+14:31:10   trained 867 steps on 1,509,297 positions (222,020 new): policy loss 1.821, value loss 0.0927
+14:43:00 match net_gen_059.npz vs net_gen_047.npz, 400 simulations each: 12 wins, 15 draws, 13 losses -> 49%
+15:00:15 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+15:00:15 checkpoint found: going on from it
+15:00:16 self-play until 22:50 with 18 processes x 128 games, 400 simulations per move, learning rate 5e-05 (games go on across generations; the network is updated every 10 minutes)
+15:10:17 generation 60: 1176 games (red 470, black 337, draw 369, resigned 386), average 61 plies; 66,224 simulations/s, 122 positions per GPU call
+15:10:46   trained 280 steps on 1,501,091 positions (71,812 new): policy loss 1.801, value loss 0.0932
+15:20:47 generation 61: 1806 games (red 640, black 474, draw 692, resigned 539), average 92 plies; 68,050 simulations/s, 118 positions per GPU call
+15:21:43   trained 652 steps on 1,510,329 positions (166,966 new): policy loss 1.785, value loss 0.0953
+15:31:44 generation 62: 1756 games (red 590, black 514, draw 652, resigned 521), average 103 plies; 67,186 simulations/s, 118 positions per GPU call
+15:32:44   trained 709 steps on 1,506,048 positions (181,584 new): policy loss 1.778, value loss 0.0983
+15:42:45 generation 63: 1816 games (red 572, black 430, draw 814, resigned 492), average 122 plies; 67,203 simulations/s, 117 positions per GPU call
+15:43:58   trained 867 steps on 1,501,291 positions (222,151 new): policy loss 1.776, value loss 0.0981
+15:53:58 generation 64: 1852 games (red 556, black 452, draw 844, resigned 470), average 118 plies; 66,345 simulations/s, 118 positions per GPU call
+15:55:09   trained 852 steps on 1,507,485 positions (218,117 new): policy loss 1.774, value loss 0.0975
+16:05:10 generation 65: 1938 games (red 580, black 468, draw 890, resigned 517), average 116 plies; 66,466 simulations/s, 117 positions per GPU call
+16:06:23   trained 881 steps on 1,508,229 positions (225,567 new): policy loss 1.768, value loss 0.0976
+16:16:24 generation 66: 1833 games (red 592, black 431, draw 810, resigned 518), average 116 plies; 66,191 simulations/s, 118 positions per GPU call
+16:17:34   trained 834 steps on 1,507,239 positions (213,677 new): policy loss 1.765, value loss 0.0970
+16:27:35 generation 67: 1852 games (red 562, black 467, draw 823, resigned 526), average 118 plies; 66,399 simulations/s, 118 positions per GPU call
+16:28:47   trained 858 steps on 1,503,438 positions (219,880 new): policy loss 1.766, value loss 0.0955
+16:38:47 generation 68: 1883 games (red 586, black 493, draw 804, resigned 545), average 113 plies; 66,161 simulations/s, 118 positions per GPU call
+16:39:57   trained 832 steps on 1,503,947 positions (213,175 new): policy loss 1.781, value loss 0.0924
+16:49:58 generation 69: 1920 games (red 592, black 471, draw 857, resigned 541), average 117 plies; 66,340 simulations/s, 117 positions per GPU call
+16:51:12   trained 882 steps on 1,504,184 positions (225,859 new): policy loss 1.788, value loss 0.0895
+17:01:13 generation 70: 1942 games (red 587, black 483, draw 872, resigned 516), average 114 plies; 66,192 simulations/s, 117 positions per GPU call
+17:02:25   trained 868 steps on 1,500,546 positions (222,372 new): policy loss 1.787, value loss 0.0896
+17:12:26 generation 71: 1843 games (red 593, black 437, draw 813, resigned 507), average 113 plies; 66,594 simulations/s, 118 positions per GPU call
+17:13:34   trained 815 steps on 1,503,539 positions (208,836 new): policy loss 1.786, value loss 0.0896
+17:23:35 generation 72: 1911 games (red 644, black 453, draw 814, resigned 553), average 113 plies; 66,605 simulations/s, 118 positions per GPU call
+17:24:46   trained 842 steps on 1,506,284 positions (215,744 new): policy loss 1.786, value loss 0.0902
+17:34:47 generation 73: 1940 games (red 612, black 459, draw 869, resigned 520), average 115 plies; 66,600 simulations/s, 117 positions per GPU call
+17:36:00   trained 870 steps on 1,504,523 positions (222,904 new): policy loss 1.787, value loss 0.0897
+17:46:00 generation 74: 1859 games (red 572, black 436, draw 851, resigned 486), average 114 plies; 66,632 simulations/s, 118 positions per GPU call
+17:47:09   trained 827 steps on 1,510,171 positions (211,944 new): policy loss 1.790, value loss 0.0892
+17:57:10 generation 75: 1859 games (red 604, black 439, draw 816, resigned 486), average 113 plies; 66,805 simulations/s, 117 positions per GPU call
+17:58:20   trained 824 steps on 1,506,560 positions (211,152 new): policy loss 1.790, value loss 0.0884
+18:08:20 generation 76: 1792 games (red 565, black 415, draw 812, resigned 481), average 118 plies; 66,776 simulations/s, 118 positions per GPU call
+18:09:30   trained 827 steps on 1,504,917 positions (211,965 new): policy loss 1.791, value loss 0.0874
+18:19:31 generation 77: 1883 games (red 616, black 424, draw 843, resigned 509), average 115 plies; 66,653 simulations/s, 117 positions per GPU call
+18:20:42   trained 851 steps on 1,500,504 positions (217,959 new): policy loss 1.794, value loss 0.0875
+18:30:43 generation 78: 1804 games (red 593, black 436, draw 775, resigned 490), average 117 plies; 66,697 simulations/s, 118 positions per GPU call
+18:31:52   trained 825 steps on 1,502,917 positions (211,249 new): policy loss 1.795, value loss 0.0877
+18:41:53 generation 79: 1864 games (red 586, black 453, draw 825, resigned 530), average 119 plies; 66,867 simulations/s, 118 positions per GPU call
+18:43:05   trained 868 steps on 1,509,493 positions (222,320 new): policy loss 1.798, value loss 0.0865
+18:53:06 generation 80: 1967 games (red 631, black 450, draw 886, resigned 554), average 112 plies; 66,654 simulations/s, 117 positions per GPU call
+18:54:18   trained 865 steps on 1,508,110 positions (221,521 new): policy loss 1.797, value loss 0.0866
+19:04:18 generation 81: 1854 games (red 598, black 460, draw 796, resigned 535), average 113 plies; 66,839 simulations/s, 118 positions per GPU call
+19:05:27   trained 820 steps on 1,506,230 positions (210,064 new): policy loss 1.794, value loss 0.0869
+19:15:28 generation 82: 1804 games (red 566, black 405, draw 833, resigned 511), average 118 plies; 66,934 simulations/s, 118 positions per GPU call
+19:16:37   trained 837 steps on 1,509,350 positions (214,272 new): policy loss 1.794, value loss 0.0862
+19:26:38 generation 83: 1845 games (red 538, black 451, draw 856, resigned 504), average 118 plies; 66,936 simulations/s, 118 positions per GPU call
+19:27:49   trained 850 steps on 1,502,536 positions (217,744 new): policy loss 1.789, value loss 0.0862
+19:37:50 generation 84: 1853 games (red 571, black 410, draw 872, resigned 482), average 117 plies; 66,901 simulations/s, 117 positions per GPU call
+19:39:00   trained 851 steps on 1,503,392 positions (217,980 new): policy loss 1.786, value loss 0.0859
+19:49:01 generation 85: 1862 games (red 563, black 448, draw 851, resigned 488), average 118 plies; 67,030 simulations/s, 118 positions per GPU call
+19:50:13   trained 859 steps on 1,501,438 positions (219,990 new): policy loss 1.785, value loss 0.0845
+20:00:14 generation 86: 1842 games (red 604, black 421, draw 817, resigned 531), average 117 plies; 66,788 simulations/s, 118 positions per GPU call
+20:01:24   trained 846 steps on 1,506,253 positions (216,807 new): policy loss 1.781, value loss 0.0854
+20:11:25 generation 87: 1810 games (red 541, black 421, draw 848, resigned 483), average 118 plies; 66,894 simulations/s, 118 positions per GPU call
+20:12:35   trained 834 steps on 1,510,493 positions (213,636 new): policy loss 1.784, value loss 0.0850
+20:22:36 generation 88: 1828 games (red 571, black 416, draw 841, resigned 497), average 118 plies; 66,823 simulations/s, 118 positions per GPU call
+20:23:46   trained 844 steps on 1,504,596 positions (216,200 new): policy loss 1.785, value loss 0.0841
+20:33:47 generation 89: 1837 games (red 590, black 414, draw 833, resigned 500), average 118 plies; 66,956 simulations/s, 118 positions per GPU call
+20:34:58   trained 847 steps on 1,507,598 positions (217,058 new): policy loss 1.784, value loss 0.0840
+20:44:59 generation 90: 1918 games (red 583, black 457, draw 878, resigned 549), average 117 plies; 66,802 simulations/s, 117 positions per GPU call
+20:46:12   trained 875 steps on 1,501,655 positions (224,104 new): policy loss 1.781, value loss 0.0843
+20:56:12 generation 91: 1908 games (red 588, black 444, draw 876, resigned 526), average 116 plies; 66,678 simulations/s, 117 positions per GPU call
+20:57:25   trained 867 steps on 1,506,111 positions (221,995 new): policy loss 1.783, value loss 0.0844
+21:07:25 generation 92: 1846 games (red 575, black 469, draw 802, resigned 545), average 115 plies; 66,836 simulations/s, 118 positions per GPU call
+21:08:35   trained 829 steps on 1,510,279 positions (212,433 new): policy loss 1.782, value loss 0.0847
+21:18:36 generation 93: 1873 games (red 567, black 423, draw 883, resigned 523), average 117 plies; 66,942 simulations/s, 117 positions per GPU call
+21:19:47   trained 857 steps on 1,501,585 positions (219,443 new): policy loss 1.780, value loss 0.0842
+21:29:48 generation 94: 1893 games (red 602, black 421, draw 870, resigned 531), average 117 plies; 66,869 simulations/s, 117 positions per GPU call
+21:31:01   trained 869 steps on 1,507,880 positions (222,518 new): policy loss 1.776, value loss 0.0850
+21:41:01 generation 95: 1821 games (red 547, black 427, draw 847, resigned 509), average 118 plies; 66,862 simulations/s, 118 positions per GPU call
+21:42:11   trained 838 steps on 1,509,039 positions (214,634 new): policy loss 1.775, value loss 0.0844
+21:52:12 generation 96: 1849 games (red 540, black 458, draw 851, resigned 505), average 118 plies; 66,874 simulations/s, 117 positions per GPU call
+21:53:23   trained 852 steps on 1,506,913 positions (218,348 new): policy loss 1.774, value loss 0.0840
+22:03:24 generation 97: 1861 games (red 562, black 448, draw 851, resigned 495), average 118 plies; 66,762 simulations/s, 118 positions per GPU call
+22:04:35   trained 856 steps on 1,505,484 positions (219,239 new): policy loss 1.774, value loss 0.0850
+22:14:36 generation 98: 1838 games (red 547, black 409, draw 882, resigned 483), average 118 plies; 66,659 simulations/s, 117 positions per GPU call
+22:15:47   trained 851 steps on 1,500,692 positions (217,884 new): policy loss 1.774, value loss 0.0842
+22:25:48 generation 99: 1960 games (red 606, black 480, draw 874, resigned 530), average 117 plies; 66,668 simulations/s, 117 positions per GPU call
+22:27:02   trained 896 steps on 1,505,243 positions (229,567 new): policy loss 1.775, value loss 0.0846
+22:37:03 generation 100: 1919 games (red 619, black 431, draw 869, resigned 497), average 112 plies; 66,724 simulations/s, 117 positions per GPU call
+22:38:12   trained 838 steps on 1,510,257 positions (214,610 new): policy loss 1.775, value loss 0.0851
+22:47:00 generation 101: 1622 games (red 534, black 376, draw 712, resigned 481), average 115 plies; 65,826 simulations/s, 118 positions per GPU call
+22:48:34   trained 730 steps on 1,501,215 positions (186,933 new): policy loss 1.776, value loss 0.0851
+22:48:35 self-play finished; the newest network is D:\Claude-Work\vscode\BetaQi\al1s_training_gpu\al1s_v2.npz
+22:48:35 test: the new network against the one in al1s_weights.npz
+22:56:39 match al1s_v2.npz vs al1s_weights.npz, 400 simulations each: 19 wins, 15 draws, 6 losses -> 66%
+18:48:57 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+18:48:57 checkpoint found: going on from it
+18:48:58 self-play until 23:00 with 18 processes x 128 games, 400 simulations per move, learning rate 5e-05 (games go on across generations; the network is updated every 10 minutes)
+18:59:00 generation 102: 1256 games (red 597, black 504, draw 155, resigned 620, 464 from endgames (32 drawn)), average 44 plies; 63,242 simulations/s, 122 positions per GPU call
+18:59:35   trained 216 steps on 1,511,110 positions (55,319 new): policy loss 1.768, value loss 0.0880
+19:09:36 generation 103: 1607 games (red 714, black 587, draw 306, resigned 640, 378 from endgames (114 drawn)), average 86 plies; 64,539 simulations/s, 118 positions per GPU call
+19:10:21   trained 543 steps on 1,507,069 positions (139,126 new): policy loss 1.769, value loss 0.0935
+19:20:22 generation 104: 1737 games (red 719, black 612, draw 406, resigned 680, 478 from endgames (183 drawn)), average 99 plies; 66,306 simulations/s, 118 positions per GPU call
+19:21:17   trained 674 steps on 1,507,534 positions (172,763 new): policy loss 1.772, value loss 0.0984
+19:31:18 generation 105: 1719 games (red 678, black 535, draw 506, resigned 631, 470 from endgames (164 drawn)), average 112 plies; 65,602 simulations/s, 118 positions per GPU call
+19:32:19   trained 753 steps on 1,502,918 positions (192,832 new): policy loss 1.782, value loss 0.1005
+19:42:19 generation 106: 1859 games (red 719, black 562, draw 578, resigned 673, 461 from endgames (152 drawn)), average 117 plies; 65,712 simulations/s, 118 positions per GPU call
+19:43:28   trained 852 steps on 1,508,397 positions (218,347 new): policy loss 1.795, value loss 0.1016
+19:53:29 generation 107: 1775 games (red 672, black 567, draw 536, resigned 694, 429 from endgames (141 drawn)), average 113 plies; 65,371 simulations/s, 118 positions per GPU call
+19:54:33   trained 787 steps on 1,509,613 positions (201,674 new): policy loss 1.804, value loss 0.1028
+20:04:34 generation 108: 1849 games (red 733, black 580, draw 536, resigned 725, 494 from endgames (169 drawn)), average 109 plies; 65,414 simulations/s, 118 positions per GPU call
+20:05:37   trained 787 steps on 1,502,571 positions (201,549 new): policy loss 1.812, value loss 0.1041
+20:15:38 generation 109: 1759 games (red 736, black 519, draw 504, resigned 672, 445 from endgames (125 drawn)), average 111 plies; 65,603 simulations/s, 118 positions per GPU call
+20:16:40   trained 765 steps on 1,500,346 positions (195,852 new): policy loss 1.818, value loss 0.1052
+20:26:41 generation 110: 1792 games (red 685, black 571, draw 536, resigned 678, 447 from endgames (132 drawn)), average 116 plies; 65,857 simulations/s, 118 positions per GPU call
+20:27:47   trained 815 steps on 1,505,975 positions (208,892 new): policy loss 1.836, value loss 0.1032
+20:37:48 generation 111: 1646 games (red 636, black 511, draw 499, resigned 619, 386 from endgames (118 drawn)), average 114 plies; 62,372 simulations/s, 119 positions per GPU call
+20:39:27   trained 732 steps on 1,504,360 positions (187,643 new): policy loss 1.846, value loss 0.0989
+20:49:31 generation 112: 1852 games (red 700, black 601, draw 551, resigned 715, 460 from endgames (144 drawn)), average 113 plies; 61,950 simulations/s, 119 positions per GPU call
+20:50:38   trained 822 steps on 1,508,857 positions (210,439 new): policy loss 1.849, value loss 0.0971
+21:00:39 generation 113: 1643 games (red 612, black 558, draw 473, resigned 672, 415 from endgames (111 drawn)), average 112 plies; 60,097 simulations/s, 119 positions per GPU call
+21:01:38   trained 721 steps on 1,502,345 positions (184,605 new): policy loss 1.849, value loss 0.0967
+21:11:39 generation 114: 1578 games (red 604, black 500, draw 474, resigned 599, 357 from endgames (112 drawn)), average 116 plies; 60,704 simulations/s, 119 positions per GPU call
+21:12:38   trained 718 steps on 1,506,869 positions (183,817 new): policy loss 1.852, value loss 0.0967
+21:22:39 generation 115: 1600 games (red 625, black 536, draw 439, resigned 649, 402 from endgames (128 drawn)), average 112 plies; 60,776 simulations/s, 119 positions per GPU call
+21:23:36   trained 701 steps on 1,506,302 positions (179,695 new): policy loss 1.851, value loss 0.0973
+21:33:37 generation 116: 1646 games (red 605, black 531, draw 510, resigned 633, 423 from endgames (146 drawn)), average 115 plies; 61,447 simulations/s, 119 positions per GPU call
+21:34:37   trained 739 steps on 1,505,106 positions (189,307 new): policy loss 1.856, value loss 0.0964
+21:44:39 generation 117: 1605 games (red 597, black 516, draw 492, resigned 597, 396 from endgames (129 drawn)), average 115 plies; 62,011 simulations/s, 119 positions per GPU call
+21:45:38   trained 724 steps on 1,507,087 positions (185,344 new): policy loss 1.863, value loss 0.0962
+21:55:40 generation 118: 1715 games (red 644, black 557, draw 514, resigned 687, 444 from endgames (125 drawn)), average 113 plies; 61,721 simulations/s, 119 positions per GPU call
+21:56:42   trained 762 steps on 1,504,955 positions (195,156 new): policy loss 1.867, value loss 0.0960
+22:06:43 generation 119: 1670 games (red 637, black 527, draw 506, resigned 640, 440 from endgames (147 drawn)), average 113 plies; 61,912 simulations/s, 119 positions per GPU call
+22:07:43   trained 740 steps on 1,506,185 positions (189,639 new): policy loss 1.872, value loss 0.0961
+22:17:45 generation 120: 1728 games (red 670, black 578, draw 480, resigned 693, 439 from endgames (148 drawn)), average 109 plies; 62,413 simulations/s, 119 positions per GPU call
+22:18:45   trained 740 steps on 1,509,370 positions (189,495 new): policy loss 1.871, value loss 0.0969
+22:28:46 generation 121: 1768 games (red 656, black 569, draw 543, resigned 671, 460 from endgames (160 drawn)), average 114 plies; 63,017 simulations/s, 119 positions per GPU call
+22:29:50   trained 788 steps on 1,503,437 positions (201,834 new): policy loss 1.875, value loss 0.0972
+22:39:51 generation 122: 1809 games (red 703, black 609, draw 497, resigned 747, 470 from endgames (152 drawn)), average 107 plies; 62,672 simulations/s, 119 positions per GPU call
+22:40:53   trained 758 steps on 1,503,555 positions (194,175 new): policy loss 1.880, value loss 0.0982
+22:50:54 generation 123: 1698 games (red 646, black 572, draw 480, resigned 624, 405 from endgames (142 drawn)), average 108 plies; 62,861 simulations/s, 119 positions per GPU call
+22:51:52   trained 715 steps on 1,508,700 positions (183,180 new): policy loss 1.879, value loss 0.0988
+22:57:00 generation 124: 900 games (red 340, black 313, draw 247, resigned 360, 231 from endgames (71 drawn)), average 108 plies; 61,425 simulations/s, 119 positions per GPU call
+22:57:32   trained 382 steps on 1,500,236 positions (97,922 new): policy loss 1.877, value loss 0.1000
+22:57:35 self-play finished; the newest network is D:\Claude-Work\vscode\BetaQi\al1s_training_gpu\al1s_v2.npz
+22:57:35 test: the new network against the one in al1s_weights.npz
+23:03:41 match al1s_v2.npz vs al1s_weights.npz, 400 simulations each: 24 wins, 5 draws, 11 losses -> 66%
+23:03:41 done. Tell Claude, or test it yourself; al1s_v2.npz is not installed yet.
+19:51:21 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+19:51:21 checkpoint found: going on from it
+19:51:22 self-play until 23:00 with 18 processes x 128 games, 400 simulations per move, learning rate 5e-05 (games go on across generations; the network is updated every 10 minutes); 324 endgame tables end games that reach them
+20:01:23 generation 125: 1609 games (red 716, black 620, draw 273, resigned 594, 720 from endgames (170 drawn), 432 ended by the tablebases (+3,528 positions of perfect play)), average 37 plies; 63,491 simulations/s, 123 positions per GPU call
+20:01:51   trained 251 steps on 1,501,134 positions (64,389 new): policy loss 1.872, value loss 0.1026
+20:11:52 generation 126: 1757 games (red 761, black 656, draw 340, resigned 677, 452 from endgames (141 drawn), 276 ended by the tablebases (+1,812 positions of perfect play)), average 79 plies; 64,732 simulations/s, 121 positions per GPU call
+20:12:37   trained 553 steps on 1,507,937 positions (141,688 new): policy loss 1.859, value loss 0.1071
+20:22:38 generation 127: 1751 games (red 716, black 618, draw 417, resigned 676, 433 from endgames (159 drawn), 254 ended by the tablebases (+1,778 positions of perfect play)), average 94 plies; 64,043 simulations/s, 120 positions per GPU call
+20:23:30   trained 655 steps on 1,504,074 positions (167,847 new): policy loss 1.851, value loss 0.1104
+20:33:31 generation 128: 1907 games (red 687, black 608, draw 612, resigned 670, 502 from endgames (182 drawn), 339 ended by the tablebases (+2,168 positions of perfect play)), average 104 plies; 63,932 simulations/s, 120 positions per GPU call
+20:34:34   trained 785 steps on 1,508,258 positions (201,150 new): policy loss 1.850, value loss 0.1121
+20:44:35 generation 129: 1949 games (red 760, black 578, draw 611, resigned 655, 490 from endgames (159 drawn), 322 ended by the tablebases (+1,980 positions of perfect play)), average 107 plies; 63,335 simulations/s, 120 positions per GPU call
+20:45:40   trained 821 steps on 1,506,147 positions (210,241 new): policy loss 1.852, value loss 0.1121
+20:55:41 generation 130: 1943 games (red 733, black 635, draw 575, resigned 672, 522 from endgames (172 drawn), 313 ended by the tablebases (+2,112 positions of perfect play)), average 101 plies; 63,086 simulations/s, 120 positions per GPU call
+20:56:43   trained 775 steps on 1,503,367 positions (198,655 new): policy loss 1.849, value loss 0.1133
+21:06:44 generation 131: 1842 games (red 741, black 570, draw 531, resigned 649, 497 from endgames (155 drawn), 303 ended by the tablebases (+1,890 positions of perfect play)), average 100 plies; 60,074 simulations/s, 120 positions per GPU call
+21:07:42   trained 732 steps on 1,506,085 positions (187,394 new): policy loss 1.849, value loss 0.1130
+21:17:43 generation 132: 1862 games (red 731, black 584, draw 547, resigned 639, 438 from endgames (138 drawn), 261 ended by the tablebases (+1,751 positions of perfect play)), average 106 plies; 62,969 simulations/s, 120 positions per GPU call
+21:18:46   trained 778 steps on 1,509,346 positions (199,196 new): policy loss 1.850, value loss 0.1124
+21:28:46 generation 133: 1965 games (red 796, black 598, draw 571, resigned 729, 492 from endgames (149 drawn), 316 ended by the tablebases (+2,020 positions of perfect play)), average 101 plies; 63,957 simulations/s, 120 positions per GPU call
+21:30:25   trained 786 steps on 1,500,372 positions (201,217 new): policy loss 1.857, value loss 0.1103
+21:40:27 generation 134: 1975 games (red 703, black 646, draw 626, resigned 690, 488 from endgames (172 drawn), 312 ended by the tablebases (+1,727 positions of perfect play)), average 104 plies; 60,652 simulations/s, 120 positions per GPU call
+21:42:11   trained 811 steps on 1,507,964 positions (207,694 new): policy loss 1.868, value loss 0.1061
+21:52:12 generation 135: 1905 games (red 725, black 600, draw 580, resigned 611, 499 from endgames (157 drawn), 348 ended by the tablebases (+2,191 positions of perfect play)), average 105 plies; 58,734 simulations/s, 120 positions per GPU call
+21:53:16   trained 795 steps on 1,509,972 positions (203,695 new): policy loss 1.867, value loss 0.1047
+22:03:17 generation 136: 1664 games (red 639, black 520, draw 505, resigned 566, 390 from endgames (139 drawn), 265 ended by the tablebases (+1,737 positions of perfect play)), average 106 plies; 56,127 simulations/s, 120 positions per GPU call
+22:04:46   trained 699 steps on 1,502,767 positions (179,152 new): policy loss 1.863, value loss 0.1053
+22:14:48 generation 137: 1726 games (red 656, black 518, draw 552, resigned 577, 442 from endgames (147 drawn), 302 ended by the tablebases (+2,058 positions of perfect play)), average 105 plies; 56,563 simulations/s, 120 positions per GPU call
+22:16:20   trained 717 steps on 1,504,157 positions (183,668 new): policy loss 1.860, value loss 0.1055
+22:26:25 generation 138: 1808 games (red 672, black 569, draw 567, resigned 617, 433 from endgames (158 drawn), 306 ended by the tablebases (+2,074 positions of perfect play)), average 105 plies; 56,277 simulations/s, 120 positions per GPU call
+22:27:58   trained 751 steps on 1,501,174 positions (192,465 new): policy loss 1.859, value loss 0.1052
+22:38:00 generation 139: 1693 games (red 635, black 515, draw 543, resigned 567, 409 from endgames (129 drawn), 283 ended by the tablebases (+1,793 positions of perfect play)), average 107 plies; 56,452 simulations/s, 120 positions per GPU call
+22:39:31   trained 718 steps on 1,505,143 positions (184,046 new): policy loss 1.855, value loss 0.1044
+22:49:32 generation 140: 1831 games (red 676, black 581, draw 574, resigned 614, 404 from endgames (126 drawn), 299 ended by the tablebases (+2,015 positions of perfect play)), average 108 plies; 57,645 simulations/s, 120 positions per GPU call
+22:51:13   trained 780 steps on 1,509,229 positions (199,904 new): policy loss 1.851, value loss 0.1048
+22:57:00 generation 141: 1200 games (red 448, black 392, draw 360, resigned 423, 289 from endgames (81 drawn), 173 ended by the tablebases (+1,129 positions of perfect play)), average 104 plies; 56,398 simulations/s, 120 positions per GPU call
+22:58:06   trained 495 steps on 1,501,481 positions (126,779 new): policy loss 1.849, value loss 0.1051
+22:58:14 self-play finished; the newest network is D:\Claude-Work\vscode\BetaQi\al1s_training_gpu\al1s_v2.npz
+22:58:14 test: the new network against the one in al1s_weights.npz
+23:06:39 match al1s_v2.npz vs al1s_weights.npz, 400 simulations each: 15 wins, 12 draws, 13 losses -> 52%
+23:06:39 done. Tell Claude, or test it yourself; al1s_v2.npz is not installed yet.
+13:03:54 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+13:03:54 checkpoint found: going on from it
+13:03:56 self-play until 22:30 with 20 processes x 128 games, 400 simulations per move, learning rate 5e-05 (games go on across generations; the network is updated every 10 minutes); 324 endgame tables end games that reach them
+13:13:57 generation 142: 1607 games (red 698, black 576, draw 333, resigned 608, 845 from endgames (197 drawn), 483 ended by the tablebases (+3,922 positions of perfect play)), average 30 plies; 60,910 simulations/s, 123 positions per GPU call
+13:14:22   trained 204 steps on 1,505,807 positions (52,441 new): policy loss 1.840, value loss 0.1063
+13:24:23 generation 143: 1800 games (red 770, black 673, draw 357, resigned 694, 427 from endgames (126 drawn), 254 ended by the tablebases (+1,899 positions of perfect play)), average 76 plies; 62,823 simulations/s, 121 positions per GPU call
+13:25:12   trained 541 steps on 1,506,424 positions (138,733 new): policy loss 1.823, value loss 0.1120
+13:35:12 generation 144: 1796 games (red 764, black 601, draw 431, resigned 649, 469 from endgames (168 drawn), 303 ended by the tablebases (+1,769 positions of perfect play)), average 89 plies; 63,205 simulations/s, 120 positions per GPU call
+13:36:09   trained 634 steps on 1,508,920 positions (162,527 new): policy loss 1.812, value loss 0.1150
+13:46:10 generation 145: 1785 games (red 678, black 595, draw 512, resigned 622, 443 from endgames (140 drawn), 320 ended by the tablebases (+2,134 positions of perfect play)), average 103 plies; 63,216 simulations/s, 120 positions per GPU call
+13:47:15   trained 727 steps on 1,509,395 positions (186,331 new): policy loss 1.808, value loss 0.1160
+13:57:16 generation 146: 1902 games (red 715, black 567, draw 620, resigned 593, 483 from endgames (172 drawn), 322 ended by the tablebases (+1,924 positions of perfect play)), average 109 plies; 62,919 simulations/s, 120 positions per GPU call
+13:58:29   trained 817 steps on 1,500,620 positions (209,369 new): policy loss 1.806, value loss 0.1158
+14:08:30 generation 147: 2053 games (red 782, black 617, draw 654, resigned 684, 524 from endgames (172 drawn), 354 ended by the tablebases (+2,264 positions of perfect play)), average 105 plies; 62,662 simulations/s, 120 positions per GPU call
+14:09:45   trained 850 steps on 1,509,953 positions (217,696 new): policy loss 1.811, value loss 0.1143
+14:19:45 generation 148: 1945 games (red 739, black 609, draw 597, resigned 637, 545 from endgames (185 drawn), 355 ended by the tablebases (+2,209 positions of perfect play)), average 100 plies; 62,828 simulations/s, 120 positions per GPU call
+14:20:53   trained 767 steps on 1,500,007 positions (196,394 new): policy loss 1.809, value loss 0.1149
+14:30:54 generation 149: 1956 games (red 719, black 642, draw 595, resigned 677, 521 from endgames (168 drawn), 352 ended by the tablebases (+2,280 positions of perfect play)), average 102 plies; 62,889 simulations/s, 120 positions per GPU call
+14:32:04   trained 792 steps on 1,503,934 positions (202,967 new): policy loss 1.808, value loss 0.1146
+14:42:05 generation 150: 1907 games (red 705, black 576, draw 626, resigned 618, 477 from endgames (159 drawn), 321 ended by the tablebases (+2,030 positions of perfect play)), average 107 plies; 63,075 simulations/s, 120 positions per GPU call
+14:43:16   trained 808 steps on 1,500,391 positions (206,856 new): policy loss 1.823, value loss 0.1110
+14:53:17 generation 151: 1900 games (red 702, black 604, draw 594, resigned 628, 466 from endgames (157 drawn), 323 ended by the tablebases (+2,404 positions of perfect play)), average 106 plies; 62,815 simulations/s, 120 positions per GPU call
+14:54:28   trained 797 steps on 1,503,286 positions (204,093 new): policy loss 1.840, value loss 0.1053
+15:04:29 generation 152: 1912 games (red 732, black 588, draw 592, resigned 649, 499 from endgames (171 drawn), 300 ended by the tablebases (+2,212 positions of perfect play)), average 105 plies; 63,088 simulations/s, 120 positions per GPU call
+15:05:39   trained 798 steps on 1,501,049 positions (204,400 new): policy loss 1.850, value loss 0.1032
+15:15:40 generation 153: 1983 games (red 723, black 626, draw 634, resigned 692, 504 from endgames (171 drawn), 331 ended by the tablebases (+2,164 positions of perfect play)), average 104 plies; 63,014 simulations/s, 120 positions per GPU call
+15:16:52   trained 815 steps on 1,501,936 positions (208,772 new): policy loss 1.848, value loss 0.1036
+15:26:53 generation 154: 1862 games (red 685, black 608, draw 569, resigned 639, 446 from endgames (140 drawn), 292 ended by the tablebases (+2,008 positions of perfect play)), average 106 plies; 62,815 simulations/s, 120 positions per GPU call
+15:28:03   trained 779 steps on 1,500,505 positions (199,538 new): policy loss 1.849, value loss 0.1038
+15:38:04 generation 155: 1872 games (red 696, black 558, draw 618, resigned 613, 491 from endgames (177 drawn), 354 ended by the tablebases (+2,313 positions of perfect play)), average 105 plies; 63,107 simulations/s, 120 positions per GPU call
+15:39:13   trained 782 steps on 1,507,863 positions (200,351 new): policy loss 1.848, value loss 0.1042
+15:49:14 generation 156: 1830 games (red 659, black 583, draw 588, resigned 615, 450 from endgames (154 drawn), 324 ended by the tablebases (+2,041 positions of perfect play)), average 105 plies; 62,942 simulations/s, 120 positions per GPU call
+15:50:21   trained 763 steps on 1,508,452 positions (195,372 new): policy loss 1.847, value loss 0.1042
+16:00:21 generation 157: 1898 games (red 692, black 598, draw 608, resigned 622, 447 from endgames (124 drawn), 306 ended by the tablebases (+2,301 positions of perfect play)), average 109 plies; 63,042 simulations/s, 120 positions per GPU call
+16:01:33   trained 822 steps on 1,506,512 positions (210,578 new): policy loss 1.851, value loss 0.1026
+16:11:34 generation 158: 1923 games (red 728, black 599, draw 596, resigned 643, 489 from endgames (167 drawn), 330 ended by the tablebases (+2,199 positions of perfect play)), average 106 plies; 62,670 simulations/s, 120 positions per GPU call
+16:12:45   trained 808 steps on 1,504,863 positions (206,969 new): policy loss 1.852, value loss 0.1034
+16:22:46 generation 159: 1985 games (red 712, black 660, draw 613, resigned 663, 514 from endgames (151 drawn), 350 ended by the tablebases (+2,550 positions of perfect play)), average 105 plies; 62,789 simulations/s, 120 positions per GPU call
+16:23:58   trained 823 steps on 1,505,209 positions (210,855 new): policy loss 1.849, value loss 0.1028
+16:33:59 generation 160: 1854 games (red 695, black 588, draw 571, resigned 644, 456 from endgames (165 drawn), 299 ended by the tablebases (+1,872 positions of perfect play)), average 104 plies; 62,822 simulations/s, 120 positions per GPU call
+16:35:07   trained 762 steps on 1,501,219 positions (195,156 new): policy loss 1.846, value loss 0.1027
+16:45:07 generation 161: 1878 games (red 663, black 591, draw 624, resigned 610, 474 from endgames (168 drawn), 348 ended by the tablebases (+2,155 positions of perfect play)), average 107 plies; 63,236 simulations/s, 120 positions per GPU call
+16:46:17   trained 792 steps on 1,502,299 positions (202,989 new): policy loss 1.848, value loss 0.1020
+16:56:18 generation 162: 1879 games (red 650, black 627, draw 602, resigned 640, 432 from endgames (139 drawn), 304 ended by the tablebases (+1,833 positions of perfect play)), average 108 plies; 62,932 simulations/s, 120 positions per GPU call
+16:57:30   trained 805 steps on 1,509,131 positions (206,326 new): policy loss 1.848, value loss 0.1012
+17:07:30 generation 163: 1859 games (red 705, black 558, draw 596, resigned 624, 451 from endgames (136 drawn), 309 ended by the tablebases (+2,094 positions of perfect play)), average 107 plies; 62,943 simulations/s, 120 positions per GPU call
+17:08:40   trained 786 steps on 1,501,920 positions (201,289 new): policy loss 1.847, value loss 0.1010
+17:18:41 generation 164: 1860 games (red 659, black 580, draw 621, resigned 614, 482 from endgames (161 drawn), 324 ended by the tablebases (+2,040 positions of perfect play)), average 108 plies; 62,810 simulations/s, 120 positions per GPU call
+17:19:51   trained 797 steps on 1,500,146 positions (204,042 new): policy loss 1.849, value loss 0.1007
+17:29:52 generation 165: 1854 games (red 682, black 570, draw 602, resigned 591, 444 from endgames (154 drawn), 313 ended by the tablebases (+1,943 positions of perfect play)), average 108 plies; 62,743 simulations/s, 120 positions per GPU call
+17:31:01   trained 791 steps on 1,510,172 positions (202,627 new): policy loss 1.845, value loss 0.1010
+17:41:02 generation 166: 1881 games (red 704, black 570, draw 607, resigned 618, 474 from endgames (160 drawn), 356 ended by the tablebases (+2,289 positions of perfect play)), average 106 plies; 62,776 simulations/s, 120 positions per GPU call
+17:42:11   trained 788 steps on 1,506,628 positions (201,805 new): policy loss 1.846, value loss 0.1008
+17:52:12 generation 167: 1858 games (red 764, black 530, draw 564, resigned 627, 478 from endgames (149 drawn), 329 ended by the tablebases (+2,343 positions of perfect play)), average 109 plies; 62,857 simulations/s, 120 positions per GPU call
+17:53:22   trained 799 steps on 1,510,452 positions (204,707 new): policy loss 1.849, value loss 0.1001
+18:03:23 generation 168: 1808 games (red 687, black 530, draw 591, resigned 618, 453 from endgames (157 drawn), 307 ended by the tablebases (+1,919 positions of perfect play)), average 108 plies; 63,012 simulations/s, 120 positions per GPU call
+18:04:32   trained 771 steps on 1,509,015 positions (197,387 new): policy loss 1.851, value loss 0.0991
+18:14:33 generation 169: 1842 games (red 681, black 564, draw 597, resigned 637, 476 from endgames (152 drawn), 315 ended by the tablebases (+2,194 positions of perfect play)), average 107 plies; 63,173 simulations/s, 120 positions per GPU call
+18:15:42   trained 782 steps on 1,502,468 positions (200,416 new): policy loss 1.852, value loss 0.0990
+18:25:43 generation 170: 1823 games (red 699, black 533, draw 591, resigned 549, 471 from endgames (167 drawn), 342 ended by the tablebases (+2,201 positions of perfect play)), average 105 plies; 62,888 simulations/s, 120 positions per GPU call
+18:26:51   trained 761 steps on 1,508,977 positions (195,032 new): policy loss 1.853, value loss 0.0989
+18:36:52 generation 171: 1921 games (red 703, black 569, draw 649, resigned 626, 476 from endgames (151 drawn), 334 ended by the tablebases (+2,020 positions of perfect play)), average 108 plies; 62,679 simulations/s, 120 positions per GPU call
+18:38:04   trained 823 steps on 1,501,763 positions (210,918 new): policy loss 1.854, value loss 0.0984
+19:29:49 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+19:29:49 checkpoint found: going on from it
+19:29:50 self-play until 23:30 with 20 processes x 128 games, 400 simulations per move, learning rate 2e-05 (games go on across generations; the network is updated every 10 minutes); no games start in an endgame; 324 endgame tables end games that reach them
+19:30:04 --- all on NVIDIA GeForce RTX 5080 Laptop GPU (PyTorch 2.11.0+cu128)
+19:30:04 checkpoint found: going on from it
+19:30:05 self-play until 22:30 with 20 processes x 128 games, 400 simulations per move, learning rate 2e-05 (games go on across generations; the network is updated every 10 minutes); no games start in an endgame; 324 endgame tables end games that reach them
+19:40:07 generation 172: 855 games (red 450, black 312, draw 93, resigned 414, 1 ended by the tablebases (+1 positions of perfect play)), average 55 plies; 60,220 simulations/s, 124 positions per GPU call
+19:40:30   trained 186 steps on 1,508,161 positions (47,697 new): policy loss 1.845, value loss 0.1011
+19:50:31 generation 173: 1485 games (red 694, black 550, draw 241, resigned 633, 46 ended by the tablebases (+233 positions of perfect play)), average 93 plies; 62,986 simulations/s, 121 positions per GPU call
+19:51:19   trained 542 steps on 1,505,440 positions (138,986 new): policy loss 1.830, value loss 0.1064
+20:01:20 generation 174: 1431 games (red 637, black 505, draw 289, resigned 591, 84 ended by the tablebases (+477 positions of perfect play)), average 110 plies; 62,507 simulations/s, 120 positions per GPU call
+20:02:15   trained 619 steps on 1,505,155 positions (158,502 new): policy loss 1.822, value loss 0.1103
+20:12:16 generation 175: 1330 games (red 541, black 404, draw 385, resigned 480, 85 ended by the tablebases (+281 positions of perfect play)), average 125 plies; 62,844 simulations/s, 120 positions per GPU call
+20:13:15   trained 652 steps on 1,501,511 positions (166,987 new): policy loss 1.821, value loss 0.1133
+20:23:16 generation 176: 1495 games (red 574, black 398, draw 523, resigned 465, 102 ended by the tablebases (+339 positions of perfect play)), average 141 plies; 59,997 simulations/s, 120 positions per GPU call
+20:24:20   trained 825 steps on 1,508,075 positions (211,225 new): policy loss 1.822, value loss 0.1131
+20:34:21 generation 177: 1430 games (red 547, black 400, draw 483, resigned 487, 95 ended by the tablebases (+418 positions of perfect play)), average 138 plies; 59,929 simulations/s, 121 positions per GPU call
+20:35:22   trained 771 steps on 1,504,696 positions (197,584 new): policy loss 1.822, value loss 0.1143
+20:45:23 generation 178: 1435 games (red 541, black 437, draw 457, resigned 477, 114 ended by the tablebases (+393 positions of perfect play)), average 134 plies; 59,904 simulations/s, 120 positions per GPU call
+20:46:23   trained 753 steps on 1,509,306 positions (192,787 new): policy loss 1.817, value loss 0.1145
+20:56:24 generation 179: 1403 games (red 546, black 411, draw 446, resigned 506, 122 ended by the tablebases (+363 positions of perfect play)), average 130 plies; 59,721 simulations/s, 120 positions per GPU call
+20:57:25   trained 717 steps on 1,508,245 positions (183,559 new): policy loss 1.817, value loss 0.1161
+21:07:26 generation 180: 1417 games (red 525, black 430, draw 462, resigned 480, 84 ended by the tablebases (+158 positions of perfect play)), average 135 plies; 59,746 simulations/s, 120 positions per GPU call
+21:08:27   trained 749 steps on 1,501,184 positions (191,814 new): policy loss 1.813, value loss 0.1176
+21:18:28 generation 181: 1399 games (red 493, black 425, draw 481, resigned 467, 94 ended by the tablebases (+308 positions of perfect play)), average 136 plies; 60,311 simulations/s, 120 positions per GPU call
+21:19:30   trained 744 steps on 1,500,117 positions (190,624 new): policy loss 1.835, value loss 0.1099
+21:29:31 generation 182: 1477 games (red 566, black 418, draw 493, resigned 499, 100 ended by the tablebases (+380 positions of perfect play)), average 136 plies; 61,043 simulations/s, 120 positions per GPU call
+21:30:38   trained 788 steps on 1,502,671 positions (201,792 new): policy loss 1.846, value loss 0.1057
+21:40:38 generation 183: 1375 games (red 515, black 409, draw 451, resigned 454, 107 ended by the tablebases (+353 positions of perfect play)), average 137 plies; 58,414 simulations/s, 120 positions per GPU call
+21:41:46   trained 739 steps on 1,505,350 positions (189,339 new): policy loss 1.850, value loss 0.1041
+21:51:47 generation 184: 1484 games (red 541, black 437, draw 506, resigned 512, 113 ended by the tablebases (+260 positions of perfect play)), average 132 plies; 59,060 simulations/s, 120 positions per GPU call
+21:52:55   trained 771 steps on 1,503,153 positions (197,384 new): policy loss 1.843, value loss 0.1042
+22:02:56 generation 185: 1463 games (red 567, black 423, draw 473, resigned 513, 92 ended by the tablebases (+341 positions of perfect play)), average 133 plies; 61,222 simulations/s, 120 positions per GPU call
+22:04:02   trained 763 steps on 1,506,650 positions (195,436 new): policy loss 1.842, value loss 0.1047
+22:14:03 generation 186: 1456 games (red 574, black 446, draw 436, resigned 467, 102 ended by the tablebases (+303 positions of perfect play)), average 133 plies; 61,061 simulations/s, 120 positions per GPU call
+22:15:06   trained 758 steps on 1,507,277 positions (194,236 new): policy loss 1.839, value loss 0.1056
+22:25:07 generation 187: 1503 games (red 571, black 428, draw 504, resigned 465, 118 ended by the tablebases (+365 positions of perfect play)), average 138 plies; 60,229 simulations/s, 120 positions per GPU call
+22:26:13   trained 812 steps on 1,501,120 positions (207,933 new): policy loss 1.839, value loss 0.1044
+22:26:16 self-play finished; the newest network is D:\Claude-Work\vscode\BetaQi\al1s_training_gpu\al1s_v2.npz
+22:26:16 test: the new network against the one in al1s_weights.npz
+22:34:57 match al1s_v2.npz vs al1s_weights.npz, 400 simulations each: 27 wins, 5 draws, 8 losses -> 74%
+22:34:57 done. Tell Claude, or test it yourself; al1s_v2.npz is not installed yet.

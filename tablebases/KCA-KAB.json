@@ -1,0 +1,17 @@
+{
+ "key": "KCA-KAB",
+ "version": 1,
+ "slots": 1701000,
+ "legal": 953906,
+ "moves": 10560505,
+ "red_to_move": {
+  "win": 71359,
+  "draw": 398751,
+  "loss": 0
+ },
+ "longest_mate": 43,
+ "seconds": {
+  "moves": 36.0,
+  "solve": 5.6
+ }
+}

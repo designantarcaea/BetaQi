@@ -1,0 +1,17 @@
+{
+ "key": "KNAB-K",
+ "version": 1,
+ "slots": 340200,
+ "legal": 203208,
+ "moves": 1201221,
+ "red_to_move": {
+  "win": 98031,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 16,
+ "seconds": {
+  "moves": 4.2,
+  "solve": 0.1
+ }
+}

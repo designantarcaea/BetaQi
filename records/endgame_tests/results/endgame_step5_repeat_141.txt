@@ -1,0 +1,8 @@
+﻿code from <project> | AL-1S network <project>\al1s_training_gpu\net_gen_141.npz | tablebases off
+al1s   C+A vs K (炮仕胜单将)             -> WIN  checkmate after 13 plies (4 s)
+al1s   R vs 2B (车胜双象)               -> WIN  stalemate (no legal moves) after 39 plies (27 s)
+al1s   R vs 2B (车胜双象)               -> WIN  stalemate (no legal moves) after 39 plies (27 s)
+al1s   C+A vs K (炮仕胜单将)             -> WIN  checkmate after 13 plies (4 s)
+al1s   C+A vs K (炮仕胜单将)             -> WIN  checkmate after 13 plies (4 s)
+al1s   R vs 2B (车胜双象)               -> WIN  stalemate (no legal moves) after 39 plies (26 s)
+al1s: 6/6 must-win endgames won

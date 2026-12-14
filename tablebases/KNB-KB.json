@@ -1,0 +1,17 @@
+{
+ "key": "KNB-KB",
+ "version": 1,
+ "slots": 476280,
+ "legal": 304656,
+ "moves": 1947418,
+ "red_to_move": {
+  "win": 37727,
+  "draw": 109517,
+  "loss": 0
+ },
+ "longest_mate": 31,
+ "seconds": {
+  "moves": 7.0,
+  "solve": 0.7
+ }
+}

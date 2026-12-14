@@ -1,0 +1,17 @@
+{
+ "key": "KRAA-KAB",
+ "version": 1,
+ "slots": 3402000,
+ "legal": 1622252,
+ "moves": 16987745,
+ "red_to_move": {
+  "win": 738170,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 20,
+ "seconds": {
+  "moves": 62.4,
+  "solve": 2.7
+ }
+}

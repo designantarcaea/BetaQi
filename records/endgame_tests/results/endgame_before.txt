@@ -1,0 +1,33 @@
+﻿code from <development copy>
+arona  R vs K (单车胜光将)               -> WIN  stalemate (no legal moves) after 3 plies (0 s)
+arona  R vs 2A (车胜双士)               -> WIN  stalemate (no legal moves) after 1 plies (0 s)
+arona  R vs N (车胜单马)                -> WIN  checkmate after 7 plies (0 s)
+arona  high P vs K (高兵胜单将)          -> WIN  stalemate (no legal moves) after 5 plies (0 s)
+arona  N vs K (单马胜光将)               -> WIN  stalemate (no legal moves) after 7 plies (0 s)
+arona  R vs 2B (车胜双象)               -> WIN  checkmate after 19 plies (4 s)
+arona  R+P vs A+B (车兵胜单士象)          -> WIN  checkmate after 11 plies (1 s)
+al1s   R vs K (单车胜光将)               -> WIN  stalemate (no legal moves) after 5 plies (2 s)
+al1s   R vs 2A (车胜双士)               -> WIN  stalemate (no legal moves) after 1 plies (0 s)
+arona  C+A vs K (炮仕胜单将)             -> WIN  checkmate after 29 plies (12 s)
+al1s   R vs N (车胜单马)                -> WIN  stalemate (no legal moves) after 7 plies (4 s)
+al1s   high P vs K (高兵胜单将)          -> WIN  stalemate (no legal moves) after 5 plies (2 s)
+al1s   N vs K (单马胜光将)               -> WIN  stalemate (no legal moves) after 9 plies (4 s)
+al1s   R vs 2B (车胜双象)               -> WIN  stalemate (no legal moves) after 79 plies (66 s)
+al1s   R+P vs A+B (车兵胜单士象)          -> WIN  stalemate (no legal moves) after 11 plies (7 s)
+al1s   C+A vs K (炮仕胜单将)             -> FAIL 60 moves each without a capture after 120 plies (108 s)
+   .........
+   ...k.....
+   .........
+   .........
+   .........
+   .........
+   .........
+   ...A.....
+   ....C....
+   ....K....
+   Red to move
+   last Red info: 1,280 simulations · 1.5 s · value +0.02 · 100 kept · CPU
+   last Red info: 26,624 simulations · 1.4 s · value +0.00 · 16 kept · CPU
+   last Red info: 92,672 simulations · 1.4 s · value +0.00 · 917 kept · CPU
+arona: 8/8 must-win endgames won
+al1s: 7/8 must-win endgames won

@@ -1,0 +1,8 @@
+﻿code from <development copy>
+arona  R+N vs full (车马胜士象全)         -> WIN  checkmate after 9 plies (1 s)
+arona  2R vs full (双车胜士象全)          -> WIN  checkmate after 19 plies (10 s)
+arona  R+C vs full (车炮胜士象全)         -> WIN  checkmate after 29 plies (21 s)
+arona  R+2P vs full (车双兵胜士象全)       -> WIN  stalemate (no legal moves) after 27 plies (17 s)
+arona  Black without a Chariot (少一车) -> WIN  checkmate after 69 plies (55 s)
+arona  Black without N+C (少马炮)      -> WIN  checkmate after 89 plies (71 s)
+arona: 6/6 must-win endgames won

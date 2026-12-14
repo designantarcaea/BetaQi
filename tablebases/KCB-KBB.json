@@ -1,0 +1,17 @@
+{
+ "key": "KCB-KBB",
+ "version": 1,
+ "slots": 1428840,
+ "legal": 931858,
+ "moves": 10786821,
+ "red_to_move": {
+  "win": 0,
+  "draw": 462610,
+  "loss": 0
+ },
+ "longest_mate": 0,
+ "seconds": {
+  "moves": 36.2,
+  "solve": 0.5
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "KRB-KAAB",
+ "version": 1,
+ "slots": 4762800,
+ "legal": 2395350,
+ "moves": 26251048,
+ "red_to_move": {
+  "win": 1100421,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 34,
+ "seconds": {
+  "moves": 95.4,
+  "solve": 6.1
+ }
+}

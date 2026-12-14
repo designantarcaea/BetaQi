@@ -1,0 +1,17 @@
+{
+ "key": "KNA-KA",
+ "version": 1,
+ "slots": 243000,
+ "legal": 134970,
+ "moves": 752912,
+ "red_to_move": {
+  "win": 65198,
+  "draw": 140,
+  "loss": 0
+ },
+ "longest_mate": 40,
+ "seconds": {
+  "moves": 2.8,
+  "solve": 0.3
+ }
+}

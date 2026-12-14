@@ -1,0 +1,17 @@
+{
+ "key": "KNABB-KA",
+ "version": 1,
+ "slots": 5103000,
+ "legal": 2725986,
+ "moves": 19424864,
+ "red_to_move": {
+  "win": 1315770,
+  "draw": 2676,
+  "loss": 0
+ },
+ "longest_mate": 42,
+ "seconds": {
+  "moves": 74.4,
+  "solve": 9.0
+ }
+}

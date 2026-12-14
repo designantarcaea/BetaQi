@@ -1,0 +1,17 @@
+{
+ "key": "KCA-KBB",
+ "version": 1,
+ "slots": 1020600,
+ "legal": 632241,
+ "moves": 7034511,
+ "red_to_move": {
+  "win": 21949,
+  "draw": 291377,
+  "loss": 0
+ },
+ "longest_mate": 37,
+ "seconds": {
+  "moves": 23.6,
+  "solve": 3.3
+ }
+}

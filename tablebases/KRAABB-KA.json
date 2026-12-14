@@ -1,0 +1,17 @@
+{
+ "key": "KRAABB-KA",
+ "version": 1,
+ "slots": 10206000,
+ "legal": 4657416,
+ "moves": 50261947,
+ "red_to_move": {
+  "win": 2109309,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 14,
+ "seconds": {
+  "moves": 180.2,
+  "solve": 6.0
+ }
+}

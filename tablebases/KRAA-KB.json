@@ -1,0 +1,17 @@
+{
+ "key": "KRAA-KB",
+ "version": 1,
+ "slots": 680400,
+ "legal": 356149,
+ "moves": 3552928,
+ "red_to_move": {
+  "win": 159493,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 14,
+ "seconds": {
+  "moves": 12.4,
+  "solve": 0.4
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "KRA-KAA",
+ "version": 1,
+ "slots": 486000,
+ "legal": 230968,
+ "moves": 2280730,
+ "red_to_move": {
+  "win": 106069,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 22,
+ "seconds": {
+  "moves": 8.3,
+  "solve": 0.3
+ }
+}

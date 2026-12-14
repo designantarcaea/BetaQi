@@ -1,0 +1,17 @@
+{
+ "key": "KNAABB-KB",
+ "version": 1,
+ "slots": 14288400,
+ "legal": 7553832,
+ "moves": 57933928,
+ "red_to_move": {
+  "win": 818416,
+  "draw": 2826146,
+  "loss": 0
+ },
+ "longest_mate": 33,
+ "seconds": {
+  "moves": 217.5,
+  "solve": 24.1
+ }
+}

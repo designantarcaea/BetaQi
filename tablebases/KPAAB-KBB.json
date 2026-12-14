@@ -1,0 +1,17 @@
+{
+ "key": "KPAAB-KBB",
+ "version": 1,
+ "slots": 8731800,
+ "legal": 4825062,
+ "moves": 31338514,
+ "red_to_move": {
+  "win": 0,
+  "draw": 2339859,
+  "loss": 0
+ },
+ "longest_mate": 0,
+ "seconds": {
+  "moves": 126.0,
+  "solve": 1.6
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "KRAB-K",
+ "version": 1,
+ "slots": 340200,
+ "legal": 188556,
+ "moves": 1858201,
+ "red_to_move": {
+  "win": 83379,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 8,
+ "seconds": {
+  "moves": 6.0,
+  "solve": 0.1
+ }
+}

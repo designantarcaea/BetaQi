@@ -1,0 +1,17 @@
+{
+ "key": "KNABB-KAB",
+ "version": 1,
+ "slots": 35721000,
+ "legal": 18828513,
+ "moves": 152393660,
+ "red_to_move": {
+  "win": 848315,
+  "draw": 8269516,
+  "loss": 0
+ },
+ "longest_mate": 43,
+ "seconds": {
+  "moves": 590.0,
+  "solve": 86.0
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "key": "KCAA-K",
+ "version": 1,
+ "slots": 97200,
+ "legal": 56298,
+ "moves": 565042,
+ "red_to_move": {
+  "win": 28047,
+  "draw": 0,
+  "loss": 0
+ },
+ "longest_mate": 20,
+ "seconds": {
+  "moves": 1.7,
+  "solve": 0.1
+ }
+}
